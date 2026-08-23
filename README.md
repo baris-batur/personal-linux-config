@@ -12,7 +12,6 @@ My dotfiles and setup for [Omarchy](https://omarchy.org) (Arch + Hyprland). This
 | `aur-pkgs.txt` | Explicitly installed AUR packages (`pacman -Qqem`) |
 | `.gitignore` | Excludes generated/cache/personal-data folders that don't belong in version control (see below) |
 
-**Intentionally not tracked** (see `.gitignore`): `mozilla/`, `Signal/`, `.android/`, `Code/Cache`, `Code/CachedData`, `Code/logs`, `Code/User/workspaceStorage`, `Lens/`, `dconf/`. These are browser profiles, message databases, emulator images, and IDE caches — either too large for git, machine/session-specific, or fully regenerable on first launch.
 
 ## Setting up a new machine
 
