@@ -1,0 +1,66 @@
+<application>
+  <component name="AcceptanceRateFactors">
+    <option name="lastSelectionTime" value="1775767784653" />
+    <option name="lastShowUpTime" value="1775767784653" />
+    <option name="prevSelected" value="true" />
+    <selectionCounts>
+      <entry key="1" value="1.996581132986111" />
+      <entry key="24" value="1.9998573133184374" />
+      <entry key="168" value="1.9999796149417386" />
+    </selectionCounts>
+    <showUpCounts>
+      <entry key="1" value="3.758159948791635" />
+      <entry key="24" value="3.989140928942724" />
+      <entry key="168" value="3.9984442858626097" />
+    </showUpCounts>
+  </component>
+  <component name="CompletionFinishedType">
+    <dailyDataMap>
+      <entry key="2026-04-09">
+        <DailyData>
+          <option name="explicitCancel" value="2" />
+          <option name="selected" value="2" />
+        </DailyData>
+      </entry>
+    </dailyDataMap>
+  </component>
+  <component name="PrefixLength">
+    <dailyDataMap>
+      <entry key="2026-04-09">
+        <DailyData>
+          <prefixLengths>
+            <entry key="1" value="2" />
+          </prefixLengths>
+        </DailyData>
+      </entry>
+    </dailyDataMap>
+  </component>
+  <component name="TimeBetweenTyping">
+    <dailyDataMap>
+      <entry key="2026-04-09">
+        <DailyData>
+          <option name="count" value="481" />
+          <option name="totalTime" value="511491" />
+        </DailyData>
+      </entry>
+      <entry key="2026-04-12">
+        <DailyData>
+          <option name="count" value="726" />
+          <option name="totalTime" value="522970" />
+        </DailyData>
+      </entry>
+      <entry key="2026-04-13">
+        <DailyData>
+          <option name="count" value="433" />
+          <option name="totalTime" value="294291" />
+        </DailyData>
+      </entry>
+      <entry key="2026-04-16">
+        <DailyData>
+          <option name="count" value="315" />
+          <option name="totalTime" value="212878" />
+        </DailyData>
+      </entry>
+    </dailyDataMap>
+  </component>
+</application>

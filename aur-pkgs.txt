@@ -1,0 +1,8 @@
+android-studio
+google-chrome
+lens-bin
+neofetch
+paru
+paru-debug
+pgadmin4
+qdirstat

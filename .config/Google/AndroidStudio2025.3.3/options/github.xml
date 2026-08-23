@@ -1,0 +1,7 @@
+<application>
+  <component name="GithubAccounts">
+    <account name="Cryonato" id="ce484293-4cef-48fa-a060-021b2aef5b69">
+      <server host="github.com" />
+    </account>
+  </component>
+</application>

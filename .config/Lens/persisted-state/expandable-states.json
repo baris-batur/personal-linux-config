@@ -1,0 +1,9 @@
+{
+  "type": "observable-map",
+  "value": [
+    [
+      "integration-item-local-kubeconfigs-sources-table",
+      false
+    ]
+  ]
+}

@@ -1,0 +1,27 @@
+<application>
+  <component name="DimensionService">
+    <location key="WELCOME_SCREEN.0.0.1920.1200@192dpi" x="958" y="572" />
+    <size key="GridCell.Tab.0.left.0.0.1920.1200" width="1816" height="262" />
+    <size key="GridCell.Tab.0.center.0.0.1920.1200" width="1816" height="262" />
+    <size key="GridCell.Tab.0.right.0.0.1920.1200" width="1816" height="262" />
+    <size key="GridCell.Tab.0.bottom.0.0.1920.1200" width="1816" height="262" />
+  </component>
+  <component name="WindowManager">
+    <frame x="3" y="23" width="952" height="573" />
+  </component>
+  <component name="WindowStateApplicationService">
+    <state x="265" y="73" width="424" height="458" key="FileChooserDialogImpl" timestamp="1775681101203">
+      <screen x="0" y="0" width="960" height="600" />
+    </state>
+    <state x="265" y="73" width="424" height="458" key="FileChooserDialogImpl/0.0.960.600/1920.0.960.540" timestamp="1775681101203" />
+    <state width="354" height="78" key="ShowUsagesActions.dimensionServiceKey.ideScale=60" timestamp="1776079424061">
+      <screen x="0" y="19" width="960" height="580" />
+    </state>
+    <state width="358" height="78" key="ShowUsagesActions.dimensionServiceKey.ideScale=60/0.0.960.600/1920.0.960.540" timestamp="1775990587841" />
+    <state width="354" height="78" key="ShowUsagesActions.dimensionServiceKey.ideScale=60/0.19.960.580" timestamp="1776079424061" />
+    <state x="479" y="286" key="WELCOME_SCREEN" timestamp="1775681034336">
+      <screen x="0" y="0" width="960" height="600" />
+    </state>
+    <state x="479" y="286" key="WELCOME_SCREEN/0.0.960.600/1920.0.960.540" timestamp="1775681034336" />
+  </component>
+</application>

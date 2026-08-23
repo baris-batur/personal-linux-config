@@ -1,0 +1,38 @@
+{
+	"__internal__": {
+		"migrations": {
+			"version": "7.0.0"
+		}
+	},
+	"clusters": [
+		{
+			"id": "007030de26db6bbe1185d74d32c699b1",
+			"metadata": [
+				[
+					"version",
+					"v1.34.4-eks-f69f56f"
+				],
+				[
+					"distribution",
+					"eks"
+				],
+				[
+					"id",
+					"552a4e59b5e0ba387e8f2a133a1ca39f3b566ace8921e3285d5e7ebade4e8198"
+				],
+				[
+					"lastSeen",
+					"2026-04-26T16:16:32.481Z"
+				],
+				[
+					"nodes",
+					3
+				],
+				[
+					"kubeSystemId",
+					"kube-system:1bd4b8dc-241a-4fd6-b31c-f4722ff07cd4"
+				]
+			]
+		}
+	]
+}

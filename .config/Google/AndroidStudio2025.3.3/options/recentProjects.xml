@@ -1,0 +1,41 @@
+<application>
+  <component name="RecentProjectsManager">
+    <option name="additionalInfo">
+      <map>
+        <entry key="$USER_HOME$/Desktop/Progark/Hexa-battle">
+          <value>
+            <RecentProjectMetaInfo frameTitle="Hexa-battle – Lwjgl3Launcher.kt [Hexa-battle.lwjgl3.main]" opened="true" projectWorkspaceId="3AOFjTwcWKRykt3W0JAYMIpkiwN">
+              <option name="activationTimestamp" value="1776853586506" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="AI-253.31033.145.2533.15113396" />
+              <option name="buildTimestamp" value="1774851420000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="6" />
+              </option>
+              <frame x="3" y="23" width="952" height="573" />
+              <option name="productionCode" value="AI" />
+              <option name="projectOpenTimestamp" value="1775681866702" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+        <entry key="$USER_HOME$/Desktop/Progark/Hexa-Copy">
+          <value>
+            <RecentProjectMetaInfo frameTitle="Hexa-Copy – Lwjgl3Launcher.kt [Hexa-Copy.lwjgl3.main]" projectWorkspaceId="3AOFjTwcWKRykt3W0JAYMIpkiwN">
+              <option name="activationTimestamp" value="1776781194050" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="AI-253.31033.145.2533.15176040" />
+              <option name="buildTimestamp" value="1775748660000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="6" />
+              </option>
+              <frame x="3" y="23" width="952" height="573" />
+              <option name="productionCode" value="AI" />
+              <option name="projectOpenTimestamp" value="1776777258185" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="lastOpenedProject" value="$USER_HOME$/Desktop/Progark/Hexa-battle" />
+  </component>
+</application>

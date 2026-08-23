@@ -1,0 +1,175 @@
+<application>
+  <component name="VimHistorySettings">
+    <history>
+      <history-cmd>
+        <entry encoding="base64">dw==</entry>
+        <entry encoding="base64">MA==</entry>
+      </history-cmd>
+      <history-search>
+        <entry encoding="base64">ZmluZFRyb29wQXQ=</entry>
+        <entry encoding="base64">MzJm</entry>
+        <entry encoding="base64">ZHJhd3RpbGU=</entry>
+        <entry encoding="base64">ZHJhd1RpbGVIaWdo</entry>
+        <entry encoding="base64">Y2FtZXJh</entry>
+        <entry encoding="base64">Z2VuZXJhdGU=</entry>
+      </history-search>
+    </history>
+  </component>
+  <component name="VimJumpsSettings">
+    <project id="Hexa-battle-ed409350">
+      <jump line="11" column="17" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/model/components/PositionComponent.kt" protocol="file" />
+      <jump line="10" column="17" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/model/components/PositionComponent.kt" protocol="file" />
+      <jump line="21" column="12" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/model/components/PositionComponent.kt" protocol="file" />
+      <jump line="19" column="25" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/model/components/PositionComponent.kt" protocol="file" />
+      <jump line="18" column="0" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/model/components/PositionComponent.kt" protocol="file" />
+      <jump line="16" column="28" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/model/components/PositionComponent.kt" protocol="file" />
+      <jump line="17" column="29" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/model/components/PositionComponent.kt" protocol="file" />
+      <jump line="27" column="4" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/model/components/PositionComponent.kt" protocol="file" />
+      <jump line="23" column="4" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/model/components/PositionComponent.kt" protocol="file" />
+      <jump line="9" column="17" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/model/components/PositionComponent.kt" protocol="file" />
+      <jump line="0" column="26" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/Hexa_Battle.kt" protocol="file" />
+      <jump line="3" column="0" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/lwjgl3/src/main/kotlin/com/tdt4240/group3/lwjgl3/Lwjgl3Launcher.kt" protocol="file" />
+      <jump line="44" column="0" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/android/build.gradle" protocol="file" />
+      <jump line="48" column="5" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/android/build.gradle" protocol="file" />
+      <jump line="47" column="69" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/android/build.gradle" protocol="file" />
+      <jump line="12" column="6" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/model/systems/SelectionSystem.kt" protocol="file" />
+      <jump line="1" column="0" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/model/systems/SelectionSystem.kt" protocol="file" />
+      <jump line="82" column="66" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/model/systems/SelectionSystem.kt" protocol="file" />
+      <jump line="32" column="12" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/model/systems/SelectionSystem.kt" protocol="file" />
+      <jump line="74" column="16" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/model/systems/SelectionSystem.kt" protocol="file" />
+      <jump line="137" column="0" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/view/View.kt" protocol="file" />
+      <jump line="102" column="26" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/view/View.kt" protocol="file" />
+      <jump line="101" column="22" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/view/View.kt" protocol="file" />
+      <jump line="28" column="31" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/view/View.kt" protocol="file" />
+      <jump line="27" column="41" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/view/View.kt" protocol="file" />
+      <jump line="120" column="8" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/view/View.kt" protocol="file" />
+      <jump line="84" column="31" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/view/View.kt" protocol="file" />
+      <jump line="82" column="43" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/view/View.kt" protocol="file" />
+      <jump line="111" column="8" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/view/View.kt" protocol="file" />
+      <jump line="116" column="63" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/view/View.kt" protocol="file" />
+      <jump line="118" column="0" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/view/View.kt" protocol="file" />
+      <jump line="126" column="55" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/view/View.kt" protocol="file" />
+      <jump line="50" column="48" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/view/View.kt" protocol="file" />
+      <jump line="76" column="16" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/view/View.kt" protocol="file" />
+      <jump line="125" column="70" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/view/View.kt" protocol="file" />
+      <jump line="127" column="72" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/view/View.kt" protocol="file" />
+      <jump line="18" column="6" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/Hexa_Battle.kt" protocol="file" />
+      <jump line="4" column="10" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/states/playstate/PlaySubState.kt" protocol="file" />
+      <jump line="8" column="6" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/states/playstate/PlayerTurnState.kt" protocol="file" />
+      <jump line="8" column="38" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/states/playstate/PlaySubState.kt" protocol="file" />
+      <jump line="8" column="6" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/states/playstate/PauseState.kt" protocol="file" />
+      <jump line="10" column="0" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/states/playstate/PlayerTurnState.kt" protocol="file" />
+      <jump line="58" column="21" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/Hexa_Battle.kt" protocol="file" />
+      <jump line="51" column="8" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/Hexa_Battle.kt" protocol="file" />
+      <jump line="101" column="3" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/model/systems/SelectionSystem.kt" protocol="file" />
+      <jump line="21" column="6" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/screens/PlayScreen.kt" protocol="file" />
+      <jump line="69" column="8" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/Hexa_Battle.kt" protocol="file" />
+      <jump line="98" column="0" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/screens/PlayScreen.kt" protocol="file" />
+      <jump line="49" column="23" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/Hexa_Battle.kt" protocol="file" />
+      <jump line="48" column="21" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/Hexa_Battle.kt" protocol="file" />
+      <jump line="47" column="21" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/Hexa_Battle.kt" protocol="file" />
+      <jump line="8" column="6" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/states/playstate/EnemyTurnState.kt" protocol="file" />
+      <jump line="28" column="5" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/states/playstate/EnemyTurnState.kt" protocol="file" />
+      <jump line="26" column="4" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/states/playstate/EnemyTurnState.kt" protocol="file" />
+      <jump line="22" column="5" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/states/playstate/PlayerTurnState.kt" protocol="file" />
+      <jump line="27" column="82" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/states/playstate/PlayerTurnState.kt" protocol="file" />
+      <jump line="26" column="7" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/states/playstate/PlayerTurnState.kt" protocol="file" />
+      <jump line="50" column="56" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/Hexa_Battle.kt" protocol="file" />
+      <jump line="83" column="20" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/view/View.kt" protocol="file" />
+      <jump line="35" column="46" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/screens/PlayScreen.kt" protocol="file" />
+      <jump line="81" column="49" filename="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/screens/PlayScreen.kt" protocol="file" />
+    </project>
+  </component>
+  <component name="VimMarksSettings">
+    <globalmarks />
+    <localmarks>
+      <file name="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/view/View.kt" timestamp="1775766967571">
+        <mark key="'" line="50" column="48" />
+        <mark key="[" line="83" column="21" />
+        <mark key="]" line="83" column="21" />
+        <mark key="^" line="84" column="31" />
+        <mark key="." line="83" column="21" />
+      </file>
+      <file name="$USER_HOME$/Desktop/Progark/Hexa-battle/android/build.gradle" timestamp="1775766402762">
+        <mark key="&quot;" line="47" column="0" />
+        <mark key="[" line="47" column="60" />
+      </file>
+      <file name="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/Hexa_Battle.kt" timestamp="1775767545926">
+        <mark key="[" line="48" column="21" />
+        <mark key="]" line="48" column="21" />
+        <mark key="^" line="48" column="21" />
+        <mark key="." line="48" column="20" />
+      </file>
+      <file name="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/states/playstate/PlayerTurnState.kt" timestamp="1775767870451">
+        <mark key="[" line="26" column="7" />
+        <mark key="]" line="26" column="7" />
+        <mark key="." line="26" column="7" />
+      </file>
+      <file name="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/model/components/PositionComponent.kt" timestamp="1775766204050">
+        <mark key="[" line="9" column="17" />
+        <mark key="]" line="11" column="18" />
+        <mark key="^" line="11" column="18" />
+        <mark key="." line="11" column="17" />
+      </file>
+      <file name="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/screens/PlayScreen.kt" timestamp="1775767604268">
+        <mark key="'" line="21" column="6" />
+        <mark key="[" line="35" column="42" />
+      </file>
+      <file name="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/model/systems/SelectionSystem.kt" timestamp="1775767420661">
+        <mark key="'" line="32" column="12" />
+        <mark key="[" line="93" column="53" />
+        <mark key="]" line="101" column="4" />
+        <mark key="." line="101" column="3" />
+        <mark key="^" line="101" column="4" />
+      </file>
+      <file name="$USER_HOME$/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/states/playstate/EnemyTurnState.kt" timestamp="1775767858390">
+        <mark key="[" line="26" column="0" />
+        <mark key="]" line="26" column="0" />
+        <mark key="." line="26" column="0" />
+      </file>
+    </localmarks>
+  </component>
+  <component name="VimRegisterSettings">
+    <registers>
+      <register name="0" type="LINE_WISE">
+        <text encoding="base64">ICBidWlsZFR5cGVzIHsKICAgIHJlbGVhc2UgewogICAgICBtaW5pZnlFbmFibGVkIHRydWUKICAgICAgcHJvZ3VhcmRGaWxlcyBnZXREZWZhdWx0UHJvZ3VhcmRGaWxlKCdwcm9ndWFyZC1hbmRyb2lkLnR4dCcpLCAncHJvZ3VhcmQtcnVsZXMucHJvJwogICAgfQogIH0KCg==</text>
+      </register>
+      <register name="1" type="CHARACTER_WISE">
+        <text encoding="base64">IHNjcmVlbi5nZXRGb250KCkuZHJhdyhzY3JlZW4uZ2V0QmF0Y2goKSwgIlBsYXkgU3RhdGUiLCAxMDBmLCAxNTBmKQogICAgICAgIHNjcmVlbi5nZXRGb250KCkuZHJhdyhzY3JlZW4uZ2V0QmF0Y2goKSwgIlBsYXllciBUdXJuIFN1YnN0YXRlIiwgMTAwZiwgMTAwZikKICAgIA==</text>
+      </register>
+      <register name="&quot;" type="CHARACTER_WISE">
+        <text encoding="base64">IHNjcmVlbi5nZXRGb250KCkuZHJhdyhzY3JlZW4uZ2V0QmF0Y2goKSwgIlBsYXkgU3RhdGUiLCAxMDBmLCAxNTBmKQogICAgICAgIHNjcmVlbi5nZXRGb250KCkuZHJhdyhzY3JlZW4uZ2V0QmF0Y2goKSwgIlBsYXllciBUdXJuIFN1YnN0YXRlIiwgMTAwZiwgMTAwZikKICAgIA==</text>
+      </register>
+      <register name="2" type="LINE_WISE">
+        <text encoding="base64">ICAgICAgIAo=</text>
+      </register>
+      <register name="3" type="CHARACTER_WISE">
+        <text encoding="base64">IHNjcmVlbi5nZXRGb250KCkuZHJhdyhzY3JlZW4uZ2V0QmF0Y2goKSwgIlBsYXkgU3RhdGUiLCAxMDBmLCAxNTBmKQogICAgICAgIA==</text>
+      </register>
+      <register name=":" type="CHARACTER_WISE">
+        <text encoding="base64">MA==</text>
+      </register>
+      <register name="-" type="CHARACTER_WISE">
+        <text encoding="base64">c2NyZWVuLmdldEZvbnQoKS5kcmF3KHNjcmVlbi5nZXRCYXRjaCgpLCAiRW5lbXkgVHVybiBTdWJzdGF0ZSIsIDEwMGYsIDEwMGYp</text>
+      </register>
+      <register name="." type="CHARACTER_WISE">
+        <text encoding="base64">MXw=</text>
+      </register>
+      <register name="/" type="CHARACTER_WISE">
+        <text encoding="base64">Z2VuZXJhdGU=</text>
+      </register>
+    </registers>
+  </component>
+  <component name="VimSearchSettings">
+    <search>
+      <last-search encoding="base64">Z2VuZXJhdGU=</last-search>
+      <last-offset encoding="base64" />
+      <last-pattern encoding="base64">Z2VuZXJhdGU=</last-pattern>
+      <last-dir encoding="base64">MQ==</last-dir>
+      <show-last encoding="base64">ZmFsc2U=</show-last>
+    </search>
+  </component>
+  <component name="VimVariables">
+    <vim-variables />
+  </component>
+</application>

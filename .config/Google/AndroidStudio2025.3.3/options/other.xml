@@ -1,0 +1,89 @@
+<application>
+  <component name="ActionHistoryManager">
+    <ids>
+      <option value="ActivateUpgradeAssistantToolWindow" />
+    </ids>
+  </component>
+  <component name="FileEditorProviderManager">{
+  &quot;selectedProviders&quot;: {
+    &quot;text-editor,android-manifest&quot;: &quot;text-editor&quot;
+  }
+}</component>
+  <component name="NotRoamableUiSettings">
+    <option name="fontSize" value="15.0" />
+    <option name="ideScale" value="0.6" />
+    <option name="presentationModeIdeScale" value="1.75" />
+  </component>
+  <component name="PropertyService"><![CDATA[{
+  "keyToString": {
+    "FindSplitterProportion": "0.21807748",
+    "GEMINI_INTELLIJ_INSTALLATION_ID": "d7b491ad-c723-45ff-9b9b-413078bef61b",
+    "GradleSupport.showInternalTestNodes": "false",
+    "MarketplacePluginsSearchHistory": "gemini",
+    "NEXT_SURVEY_TIMESTAMP": "2026-04-16T20:08:05.565092129Z",
+    "NextRunPlatformUpdateBuild": "AI-253.32098.37.2534.15232325",
+    "NextRunPlatformUpdateSelfBuild": "AI-253.31033.145.2533.15176040",
+    "NextRunPlatformUpdateVersion": "Panda 4 | 2025.3.4",
+    "RunOnceActivity.TerminalFontSettingsService.fixStoredNonMonospacedFonts": "true",
+    "RunOnceActivity.TerminalOptionsProvider.migration.2025.1.1": "true",
+    "RunOnceActivity.VFSInitializationConditionsToFusReporter": "true",
+    "RunOnceActivity.cache.folding.model.on.disk.true": "true",
+    "RunOnceActivity.cidr.test.framework.showIndexingAsTask": "true",
+    "RunOnceActivity.cidr.test.roots.only": "true",
+    "RunOnceActivity.git.modal.commit.toggle": "true",
+    "RunOnceActivity.reset.auto.reparse.settings.to.default": "true",
+    "RunOnceActivity.set.chat.model.provider.canary4": "true",
+    "SettingsSearchHistory": "font size\nfont\nzoom",
+    "Source Code Editor With PreviewLayout": "Editor only",
+    "StudioBot.ActiveTab": "Agent",
+    "StudioBot.Agent.MigratedToPermissions": "true",
+    "StudioBot.Agent.conversationMode": "FAST",
+    "TerminalCompletionPopupPromotion.shownCount": "3",
+    "build.toolwindow.Build Output.selection.state": "com.intellij.build.BuildTreeConsoleView",
+    "build.toolwindow.Sync.selection.state": "com.intellij.build.BuildTreeConsoleView",
+    "build.toolwindow.run.selection.state": "com.intellij.build.BuildTreeConsoleView",
+    "com.android.tools.idea.marketing.dialog.show.count.barisduck2@gmail.com": "1",
+    "com.android.tools.idea.marketing.dialog.show.count.barisduck@gmail.com": "1",
+    "com.android.tools.idea.marketing.dialog.shown.once.barisduck2@gmail.com.2025.3": "true",
+    "com.android.tools.idea.marketing.dialog.shown.once.barisduck@gmail.com.2025.3": "true",
+    "com.google.aiplugin.rag.indexer.implementation": "com.google.aiplugin.rag.bm25.CrawlerBm25Indexer/v3",
+    "enter_selection_count": "5",
+    "experimental.ui.first.switch": "true",
+    "experimental.ui.used.version": "253.31033.145.2533.15176040",
+    "fileTypeChangedCounter": "1",
+    "fontSizeToResetConsole": "13.0",
+    "fontSizeToResetEditor": "13.0",
+    "got.it.tooltip.Plugins Auto-Update": "1",
+    "ide.islands.ab3": "true",
+    "input.method.disabler.muted": "true",
+    "installed.kotlin.plugin.version": "253.31033.145.2533.15176040-AS",
+    "kotlin.lastUpdateCheck": "1776777103036",
+    "last_opened_file_path": "/home/tinman/Desktop/Progark/Hexa-battle",
+    "migrate.android.sdk.path.to.roamable.storage": "false",
+    "migrated.non.roamable.values.from.general.settings": "true",
+    "previousColorScheme": "_@user_Islands Dark",
+    "registry.to.advanced.settings.migration.build": "AI-253.31033.145.2533.15176040",
+    "studio.bot.shown": "true",
+    "studio.ml.bot.history.legacySessionRestored": "true",
+    "terminal.gen.one.option.visible": "false",
+    "terminal.is.new.user": "true"
+  },
+  "keyToStringList": {
+    "DAILY_ACTION_TIMESTAMPS": [
+      "2026-04-09T20:08:03.397220767Z",
+      "2026-04-15T18:51:06.078660202Z",
+      "2026-04-21T09:33:31.252758580Z"
+    ],
+    "file.chooser.recent.files": [
+      "/home/tinman/Desktop/Progark/Hexa-Copy",
+      "/home/tinman/Desktop/Progark/Hexa-battle"
+    ],
+    "fileTypeDetectors": [
+      "com.intellij.ide.scratch.ScratchFileServiceImpl$Detector",
+      "com.jetbrains.cidr.lang.OCHeaderFileTypeDetector",
+      "com.android.tools.idea.profilers.capture.MemoryCaptureFileType$Detector",
+      "org.jetbrains.plugins.textmate.TextMateFileType$TextMateFileDetector"
+    ]
+  }
+}]]></component>
+</application>

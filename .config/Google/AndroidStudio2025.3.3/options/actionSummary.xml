@@ -1,0 +1,337 @@
+<application>
+  <component name="ActionsLocalSummary">
+    <e n="$Copy">
+      <i c="6" l="1775767499922" />
+    </e>
+    <e n="$Delete">
+      <i c="3" l="1775739794535" />
+    </e>
+    <e n="$Paste">
+      <i c="3" l="1776764859571" />
+    </e>
+    <e n="$Redo">
+      <i c="4" l="1776346388494" />
+    </e>
+    <e n="$SelectAll">
+      <i c="41" l="1776355366520" />
+    </e>
+    <e n="$Undo">
+      <i c="74" l="1776355125758" />
+    </e>
+    <e n="ActivateUpgradeAssistantToolWindow">
+      <i c="1" d="1" l="1776346563528" k="1776346563528" />
+    </e>
+    <e n="Android.AdbDevicePairing">
+      <i c="1" l="1775681881619" />
+    </e>
+    <e n="Android.BuildApk">
+      <i c="1" l="1776682275962" />
+    </e>
+    <e n="Android.SyncProject">
+      <i c="1" l="1776279153670" />
+    </e>
+    <e n="AutoIndentLines">
+      <i c="3" l="1775766356123" />
+    </e>
+    <e n="ChangesView.Revert">
+      <i c="4" l="1776718570447" />
+    </e>
+    <e n="ChangesView.ShowCommitOptions">
+      <i c="1" l="1776777217561" />
+    </e>
+    <e n="CheckinProject">
+      <i c="1" l="1776777217284" />
+    </e>
+    <e n="CloseProject">
+      <i c="1" l="1775681835268" />
+    </e>
+    <e n="CollapseAll">
+      <i c="1" l="1775681221723" />
+    </e>
+    <e n="ConfigureEditorTabs">
+      <i c="2" l="1775681550293" />
+    </e>
+    <e n="DeveloperServices.ConnectionAssistant">
+      <i c="1" l="1775681869196" />
+    </e>
+    <e n="EditorBackSpace">
+      <i c="497" l="1776355184942" />
+    </e>
+    <e n="EditorChooseLookupItem">
+      <i c="127" l="1776355430739" />
+    </e>
+    <e n="EditorCopy">
+      <i c="48" l="1776762633567" />
+    </e>
+    <e n="EditorCut">
+      <i c="16" l="1776354621438" />
+    </e>
+    <e n="EditorDelete">
+      <i c="11" l="1775766452805" />
+    </e>
+    <e n="EditorDeleteLine">
+      <i c="1" l="1775739344098" />
+    </e>
+    <e n="EditorDeleteToWordStart">
+      <i c="134" l="1776349495766" />
+    </e>
+    <e n="EditorDown">
+      <i c="275" l="1776354624337" />
+    </e>
+    <e n="EditorEnter">
+      <i c="122" l="1776355427906" />
+    </e>
+    <e n="EditorEscape">
+      <i c="31" l="1776080057681" />
+    </e>
+    <e n="EditorLeft">
+      <i c="31" l="1776717688414" />
+    </e>
+    <e n="EditorLeftWithSelection">
+      <i c="1" l="1776354498257" />
+    </e>
+    <e n="EditorNextWord">
+      <i c="14" l="1776079462448" />
+    </e>
+    <e n="EditorNextWordWithSelection">
+      <i c="9" l="1776280548439" />
+    </e>
+    <e n="EditorPaste">
+      <i c="63" l="1776777389437" />
+    </e>
+    <e n="EditorPreviousWord">
+      <i c="20" l="1776079480550" />
+    </e>
+    <e n="EditorPreviousWordWithSelection">
+      <i c="45" l="1776354497395" />
+    </e>
+    <e n="EditorRight">
+      <i c="35" l="1776355180720" />
+    </e>
+    <e n="EditorRightWithSelection">
+      <i c="33" l="1776079099045" />
+    </e>
+    <e n="EditorTab">
+      <i c="45" l="1776798200891" />
+    </e>
+    <e n="EditorTabsEntryPoint">
+      <i c="2" l="1775681545404" />
+    </e>
+    <e n="EditorUp">
+      <i c="33" l="1776354623712" />
+    </e>
+    <e n="FileChooser.Refresh">
+      <i c="1" l="1776777242975" />
+    </e>
+    <e n="Find">
+      <i c="26" l="1776355036198" />
+    </e>
+    <e n="Floating.CodeToolbar.Extract">
+      <i c="11" l="1775991129171" />
+    </e>
+    <e n="Floating.CodeToolbar.Surround">
+      <i c="9" l="1775991110294" />
+    </e>
+    <e n="Git.Rebase.Abort">
+      <i c="7" l="1776354105109" />
+    </e>
+    <e n="Git.Rebase.Continue">
+      <i c="6" l="1776349889234" />
+    </e>
+    <e n="Git.ResolveConflicts">
+      <i c="1" l="1776280266226" />
+    </e>
+    <e n="GitCheckoutAction">
+      <i c="6" l="1776591444086" />
+    </e>
+    <e n="GitMergeRefAction">
+      <i c="1" l="1775991331560" />
+    </e>
+    <e n="Github.PullRequest.Timeline.Show">
+      <i c="1" l="1776280636020" />
+    </e>
+    <e n="GoogleLoginV2.LoginService">
+      <i c="2" l="1776799407575" />
+    </e>
+    <e n="GotoDeclaration">
+      <i c="24" l="1776355409548" />
+    </e>
+    <e n="HideAllWindows">
+      <i c="11" l="1776348468848" />
+    </e>
+    <e n="InsertInlineCompletionAction">
+      <i c="2" l="1775767784652" />
+    </e>
+    <e n="Kotlin.NewFile">
+      <i c="3" l="1775991875451" />
+    </e>
+    <e n="OpenFile">
+      <i c="1" l="1776777230313" />
+    </e>
+    <e n="PasteMultiple">
+      <i c="1" l="1775767319253" />
+    </e>
+    <e n="RedesignedRunConfigurationSelector">
+      <i c="26" l="1776798206244" />
+    </e>
+    <e n="RenameElement">
+      <i c="1" l="1775738627613" />
+    </e>
+    <e n="Rerun">
+      <i c="1" l="1776278906158" />
+    </e>
+    <e n="Run">
+      <i c="178" l="1776851616467" />
+    </e>
+    <e n="SaveAll">
+      <i c="1" l="1775765386782" />
+    </e>
+    <e n="SearchEverywhere">
+      <i c="3" l="1776799410909" />
+    </e>
+    <e n="SettingsEntryPoint">
+      <i c="15" l="1776798212006" />
+    </e>
+    <e n="ShowSettings">
+      <i c="3" l="1775681631786" />
+    </e>
+    <e n="SpeedSearch">
+      <i c="1" l="1775767392692" />
+    </e>
+    <e n="Stop">
+      <i c="12" l="1776781200227" />
+    </e>
+    <e n="Terminal.CommandCompletion.InsertSuggestion">
+      <i c="14" l="1776792846201" />
+    </e>
+    <e n="Terminal.CopySelectedText">
+      <i c="1" l="1775739899910" />
+    </e>
+    <e n="Terminal.Paste">
+      <i c="4" l="1776793489639" />
+    </e>
+    <e n="ToggleLineBreakpoint">
+      <i c="1" l="1776777138289" />
+    </e>
+    <e n="WelcomeScreen.OpenProject">
+      <i c="1" l="1775681088108" />
+    </e>
+    <e n="WelcomeScreen.Plugins">
+      <i c="3" l="1776281490357" />
+    </e>
+    <e n="WelcomeScreen.RunAndroidSdkManager">
+      <i c="1" l="1775681847624" />
+    </e>
+    <e n="android.device.power.button">
+      <i c="13" l="1776793235675" />
+    </e>
+    <e n="android.device.rotate.left">
+      <i c="9" l="1776777494039" />
+    </e>
+    <e n="android.device.rotate.right">
+      <i c="4" l="1776340908169" />
+    </e>
+    <e n="android.streaming.hardware.input">
+      <i c="4" l="1776778789603" />
+    </e>
+    <e n="com.android.build.output.LongDownloadsNotifier$notifyIfTimeElapsed$1$1">
+      <i c="1" l="1775681189461" />
+    </e>
+    <e n="com.android.tools.adtui.actions.DropDownAction">
+      <i c="2" l="1776347207983" />
+    </e>
+    <e n="com.android.tools.idea.devicemanagerv2.DeviceManagerPanel$toAnAction$2">
+      <i c="2" l="1776347210802" />
+    </e>
+    <e n="com.android.tools.idea.devicemanagerv2.EditDeviceAction">
+      <i c="1" l="1775730671550" />
+    </e>
+    <e n="com.android.tools.idea.gradle.project.build.invoker.GradleBuildInvokerImpl$RestartAction">
+      <i c="1" l="1775766328739" />
+    </e>
+    <e n="com.android.tools.idea.gradle.project.upgrade.ProjectUpgradeNotification$1">
+      <i c="6" l="1776346526047" />
+    </e>
+    <e n="com.android.tools.idea.gradle.project.upgrade.ProjectUpgradeNotification$4">
+      <i c="1" l="1776346941933" />
+    </e>
+    <e n="com.android.tools.idea.streaming.core.StreamingToolWindowFactory$MoveToWindowAction">
+      <i c="1" l="1775730492579" />
+    </e>
+    <e n="com.intellij.execution.lineMarker.LineMarkerActionWrapper">
+      <i c="6" l="1776777439866" />
+    </e>
+    <e n="com.intellij.execution.ui.RunToolbarPopupKt$createRunConfigurationWithInlines$1">
+      <i c="20" l="1776798207849" />
+    </e>
+    <e n="com.intellij.find.SearchReplaceComponent$CloseAction">
+      <i c="6" l="1776281407807" />
+    </e>
+    <e n="com.intellij.find.editorHeaderActions.NextOccurrenceAction">
+      <i c="5" l="1776355047930" />
+    </e>
+    <e n="com.intellij.find.editorHeaderActions.PrevOccurrenceAction">
+      <i c="1" l="1776080095699" />
+    </e>
+    <e n="com.intellij.notification.NotificationAction$Simple">
+      <i c="7" l="1776680758155" />
+    </e>
+    <e n="com.intellij.openapi.actionSystem.AnActionWrapper">
+      <i c="167" l="1776280493418" />
+    </e>
+    <e n="com.intellij.openapi.actionSystem.impl.ActionToolbarImpl$2">
+      <i c="1" l="1775681842565" />
+    </e>
+    <e n="com.intellij.openapi.editor.impl.EditorMarkupModelImpl$TrafficLightAction">
+      <i c="1" l="1776280517603" />
+    </e>
+    <e n="com.intellij.openapi.externalSystem.service.execution.ExternalSystemRunConfiguration$MyTaskRerunAction">
+      <i c="1" l="1775766287745" />
+    </e>
+    <e n="com.intellij.openapi.externalSystem.util.ExternalSystemUtil$6">
+      <i c="1" l="1776346512388" />
+    </e>
+    <e n="com.intellij.openapi.fileEditor.impl.tabActions.CloseTab">
+      <i c="10" l="1776764084022" />
+    </e>
+    <e n="com.intellij.openapi.project.DumbAwareAction$SimpleDumbAwareAction">
+      <i c="54" l="1776349561828" />
+    </e>
+    <e n="com.intellij.openapi.ui.DialogWrapper$5">
+      <i c="2" l="1776799421617" />
+    </e>
+    <e n="com.intellij.openapi.updateSettings.impl.UpdateSettingsEntryPointActionProvider$2">
+      <i c="1" l="1776343171038" />
+    </e>
+    <e n="com.intellij.openapi.updateSettings.impl.UpdateSettingsEntryPointActionProvider$IdeUpdateAction">
+      <i c="1" l="1776279164065" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.SquareAnActionButton">
+      <i c="144" l="1776793427100" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.customFrameDecorations.header.toolbar.MainMenuButton$ShowMenuAction">
+      <i c="10" l="1776777220244" />
+    </e>
+    <e n="com.intellij.terminal.frontend.action.SendShortcutToTerminalAction">
+      <i c="190" l="1776804989652" />
+    </e>
+    <e n="com.intellij.toolWindow.ShowMoreToolWindowsAction">
+      <i c="1" l="1776353744656" />
+    </e>
+    <e n="com.intellij.toolWindow.ToolWindowHeader$HideAction">
+      <i c="22" l="1776798169452" />
+    </e>
+    <e n="com.intellij.toolWindow.ToolWindowHeader$ShowOptionsAction">
+      <i c="3" l="1776793185363" />
+    </e>
+    <e n="com.intellij.ui.components.BasicOptionButtonUI$ActionDelegate">
+      <i c="1" l="1775986510036" />
+    </e>
+    <e n="com.maddyhome.idea.vim.group.NotificationService$notifyAboutShortcutConflict$2">
+      <i c="3" l="1775986471327" />
+    </e>
+    <e n="editRunConfigurations">
+      <i c="1" l="1776762628474" />
+    </e>
+  </component>
+</application>

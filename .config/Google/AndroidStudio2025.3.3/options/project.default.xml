@@ -1,0 +1,20 @@
+<application>
+  <component name="ProjectManager">
+    <defaultProject>
+      <component name="AutoImportSettings">
+        <option name="autoReloadType" value="NONE" />
+      </component>
+      <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "settings.editor.selected.configurable": "AndroidSdkUpdater"
+  }
+}]]></component>
+      <component name="WindowStateProjectService">
+        <state x="219" y="127" width="516" height="350" key="SettingsEditor.ideScale=60" timestamp="1775681863993">
+          <screen x="0" y="0" width="960" height="600" />
+        </state>
+        <state x="219" y="127" width="516" height="350" key="SettingsEditor.ideScale=60/0.0.960.600/1920.0.960.540" timestamp="1775681863993" />
+      </component>
+    </defaultProject>
+  </component>
+</application>

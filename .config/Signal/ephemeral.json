@@ -1,0 +1,15 @@
+{
+  "localeOverride": null,
+  "system-tray-setting": "DoNotUseSystemTray",
+  "spell-check": true,
+  "theme-setting": "system",
+  "window": {
+    "maximized": true,
+    "autoHideMenuBar": false,
+    "fullscreen": false,
+    "width": 621,
+    "height": 750,
+    "x": 0,
+    "y": 0
+  }
+}

@@ -1,0 +1,87 @@
+INFO 3/29/2026, 2:37:16 PM  65  launch with argv [/usr/share/typora/Typora, --enable-wayland-ime]
+INFO 3/29/2026, 2:37:16 PM  176  ------------------start------------------
+DEBUG 3/29/2026, 2:37:16 PM  191  before setting 
+DEBUG 3/29/2026, 2:37:16 PM  221  prepDatabase /home/tinman/.config/Typora/profile.data
+DEBUG 3/29/2026, 2:37:16 PM  227  prepDatabase /home/tinman/.config/Typora/history.data
+INFO 3/29/2026, 2:37:16 PM  232  OS is linux 6.19.9-arch1-1
+INFO 3/29/2026, 2:37:16 PM  232  launchFromDiffVersion, pre version is undefined
+INFO 3/29/2026, 2:37:16 PM  232  start LM in devVersion=false
+INFO 3/29/2026, 2:37:16 PM  250  overwriteThemeFolder
+DEBUG 3/29/2026, 2:37:16 PM  255  after setting 
+INFO 3/29/2026, 2:37:16 PM  255  typora version: 1.12.4
+DEBUG 3/29/2026, 2:37:16 PM  310  app.openFile
+INFO 3/29/2026, 2:37:16 PM  314  [watch L]
+DEBUG 3/29/2026, 2:37:16 PM  314  prepDatabase /home/tinman/.config/Typora/uTyNw5V6av
+INFO 3/29/2026, 2:37:16 PM  318  no info
+INFO 3/29/2026, 2:37:16 PM  318  ls put SLicense
+DEBUG 3/29/2026, 2:37:16 PM  318  onUnfillLicense
+DEBUG 3/29/2026, 2:37:16 PM  318  trailRemains is 15
+INFO 3/29/2026, 2:37:16 PM  319  [L] installDate is 3/29/2026, trail remains: 15 days
+DEBUG 3/29/2026, 2:37:16 PM  319  onUnfillLicense
+INFO 3/29/2026, 2:37:16 PM  319  [watch L] hasL: false
+DEBUG 3/29/2026, 2:37:16 PM  378  added recovery 1 null  (0)
+DEBUG 3/29/2026, 2:37:16 PM  404  putAccelerator File -> &File
+DEBUG 3/29/2026, 2:37:16 PM  405  putAccelerator Edit -> &Edit
+DEBUG 3/29/2026, 2:37:16 PM  405  putAccelerator Paragraph -> &Paragraph
+DEBUG 3/29/2026, 2:37:16 PM  405  putAccelerator Format -> F&ormat
+DEBUG 3/29/2026, 2:37:16 PM  407  putAccelerator View -> &View
+DEBUG 3/29/2026, 2:37:16 PM  407  putAccelerator Themes -> &Themes
+DEBUG 3/29/2026, 2:37:16 PM  407  putAccelerator Help -> &Help
+INFO 3/29/2026, 2:37:16 PM  508  synced recovery
+user-dict.json not found
+INFO 3/29/2026, 2:37:16 PM  560  [focus] 1
+DEBUG 3/29/2026, 2:37:17 PM  1262  onUnfillLicense
+ERROR 3/29/2026, 2:37:17 PM  1277  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+INFO 3/29/2026, 2:37:17 PM  1280  handle document.loadData
+DEBUG 3/29/2026, 2:37:17 PM  1280  document.loadData 0
+ERROR 3/29/2026, 2:37:17 PM  1281  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+INFO 3/29/2026, 2:37:17 PM  1361  [RenderProcess 1][Log] [UndoManager] reset commandStack
+INFO 3/29/2026, 2:37:17 PM  1362  [RenderProcess 1][Log] reset NodeMap
+DEBUG 3/29/2026, 2:37:17 PM  1380  added recovery 1   (0)
+INFO 3/29/2026, 2:37:17 PM  1383  synced recovery
+INFO 3/29/2026, 2:37:18 PM  1658  [RenderProcess 1][Log] onBecomeActive
+INFO 3/29/2026, 2:37:18 PM  1658  [RenderProcess 1][Log] File.activeWindow = true
+INFO 3/29/2026, 2:37:18 PM  1716  [blur] 1
+INFO 3/29/2026, 2:37:18 PM  1716  [win] blur
+INFO 3/29/2026, 2:37:18 PM  2594  [focus] 1
+ERROR 3/29/2026, 2:37:35 PM  18999  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+ERROR 3/29/2026, 2:37:35 PM  19002  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+ERROR 3/29/2026, 2:37:37 PM  21029  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+ERROR 3/29/2026, 2:37:37 PM  21033  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+ERROR 3/29/2026, 2:37:41 PM  24773  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+ERROR 3/29/2026, 2:37:41 PM  24775  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+ERROR 3/29/2026, 2:37:43 PM  27145  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+ERROR 3/29/2026, 2:37:43 PM  27147  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+ERROR 3/29/2026, 2:37:46 PM  29820  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+ERROR 3/29/2026, 2:37:46 PM  29822  Error: net::ERR_FILE_NOT_FOUND
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:123516)
+    at SimpleURLLoaderWrapper.emit (node:events:518:28)
+DEBUG 3/29/2026, 2:37:48 PM  32164  added recovery 1   (0)
+INFO 3/29/2026, 2:37:48 PM  32165  synced recovery
+INFO 3/29/2026, 2:37:51 PM  35127  synced recovery
+INFO 3/29/2026, 2:37:51 PM  35127  ----------------before-quit-----------------
+INFO 3/29/2026, 2:37:51 PM  35127  ------------------will-quit------------------
+INFO 3/29/2026, 2:37:51 PM  35129  -----------------quit------------------
+INFO 3/29/2026, 2:37:51 PM  35129  closeLogging

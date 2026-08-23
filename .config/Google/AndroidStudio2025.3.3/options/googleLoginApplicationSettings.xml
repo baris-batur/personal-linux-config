@@ -1,0 +1,29 @@
+<application>
+  <component name="GoogleLoginApplicationSettings">
+    <option name="activeUser" value="barisduck2@gmail.com" />
+    <option name="userEmail2FeaturesStore">
+      <map>
+        <entry key="barisduck2@gmail.com">
+          <value>
+            <set>
+              <option value="GiAS" />
+              <option value="User Info" />
+              <option value="Notifications" />
+              <option value="Firebase" />
+              <option value="Backup and Sync" />
+            </set>
+          </value>
+        </entry>
+        <entry key="barisduck@gmail.com">
+          <value>
+            <set>
+              <option value="GiAS" />
+              <option value="Notifications" />
+              <option value="User Info" />
+            </set>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</application>

@@ -1,0 +1,7 @@
+{
+  "type": "observable-box",
+  "value": {
+    "hasBeenShown": true,
+    "outcome": "completed"
+  }
+}

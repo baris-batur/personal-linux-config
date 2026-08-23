@@ -1,0 +1,383 @@
+2026-04-26T16:10:51.129Z info: 	Starting v2026.4.151333-latest of Lens...
+2026-04-26T16:10:51.166Z debug: 	[USER-PREFERENCES]: fromStore() { preferences: { updateChannel: 'latest' } }
+2026-04-26T16:10:51.168Z debug: 	[LENS-USER-STORE]: LOADED from /home/tinman/.config/Lens/lens-user-store.json
+2026-04-26T16:10:51.169Z info: 	[BASE-STORE]: saving /home/tinman/.config/Lens/lens-user-store.json...
+2026-04-26T16:10:51.201Z info: 	[LOCAL-STORAGE]: initialized
+2026-04-26T16:10:51.202Z debug: 	[LENS-CLUSTER-STORE]: LOADED from /home/tinman/.config/Lens/lens-cluster-store.json
+2026-04-26T16:10:51.203Z info: 	[BASE-STORE]: saving /home/tinman/.config/Lens/lens-cluster-store.json...
+2026-04-26T16:10:51.220Z info: 	🔌 Starting LensProxy
+2026-04-26T16:10:51.224Z info: 	[INTERNAL-PROXY-MAIN]: Proxy server has started at 127.0.0.1:43905
+2026-04-26T16:10:51.226Z info: 	🔎 Testing LensProxy connection ...
+2026-04-26T16:10:51.266Z info: 	[RUN-MANY-PERFORMANCE-LOGGING]: Running runnables for "after-window-is-opened" took 5.77 ms.
+
+Individual runnables took:
+- lens-core-main:show-dock-for-first-opened-window	0.07 ms
+2026-04-26T16:10:51.282Z info: 	⚡ LensProxy connection OK
+2026-04-26T16:10:51.282Z info: 	[RUN-MANY-PERFORMANCE-LOGGING]: Running runnables for "before-application-is-loading-injection-token" took 158.19 ms.
+
+Individual runnables took:
+- internal-proxy-main:run-setup-lens-proxy                 	153.08 ms
+- cluster-common:storage-initialization                    	80.32 ms 
+- lens-core-main:setup-cluster-state-broadcasting          	79.75 ms 
+- local-storage-feature:run-initialization-of-local-storage	73.03 ms 
+- lens-core-main:setup-internal-proxy-bypass               	49.42 ms 
+- user-preferences:storage-initialization                  	44.37 ms 
+- lens-core-main:setup-system-ca                           	2.73 ms  
+- messaging:start-listening-of-channels                    	1.61 ms  
+- lens-core-main:log-version-on-start                      	0.66 ms  
+- electron-main:setup-runnables-after-update-is-downloaded 	0.46 ms  
+2026-04-26T16:10:51.288Z info: 	🐚 Syncing shell environment
+2026-04-26T16:10:51.289Z info: 	[UNIX-SHELL-ENV]: running against /usr/bin/bash { command: ` '/usr/share/lens/lens-desktop' -p '"eea2933de4f34b449b0d3ef019500f22" + JSON.stringify(process.env) + "eea2933de4f34b449b0d3ef019500f22"'`, shellArgs: [ '-l', '-i' ] }
+2026-04-26T16:10:51.309Z info: 	[ELECTRON-WINDOW]: Loading content for window "splash" from file: /usr/share/lens/resources/app.asar/static/splash.html...
+2026-04-26T16:10:51.323Z info: 	📟 Setting protocol client for lens://
+2026-04-26T16:10:51.344Z info: 	📟 Protocol client register failed ❗
+2026-04-26T16:10:51.346Z info: 	[RUN-MANY-PERFORMANCE-LOGGING]: Running runnables for "after-window-is-opened" took 41.4 ms.
+
+Individual runnables took:
+- lens-core-main:show-dock-for-first-opened-window	0.01 ms
+2026-04-26T16:10:51.363Z info: 	[TOKEN-REFRESHER]: forceRefresh() refreshing tokens...
+2026-04-26T16:10:51.381Z error: 	[TOKEN-REFRESHER]: Unknown error Refresh token missing.
+2026-04-26T16:10:51.381Z error: 	[TOKEN-REFRESHER]: Error: Refresh token missing.
+2026-04-26T16:10:51.381Z warn: 	[TOKEN-REFRESHER]: Couldn't refresh tokens, starting token refresher later.
+2026-04-26T16:10:51.381Z error: 	[TOKEN-REFRESHER]: Error: Refresh token missing.
+2026-04-26T16:10:51.439Z info: 	[ELECTRON-WINDOW]: Window "splash" loaded
+2026-04-26T16:10:51.449Z error: 	[TOKEN-REFRESHER]: Unknown error .isAuthenticated() returns false
+2026-04-26T16:10:51.541Z debug: 	[UNIX-SHELL-ENV]: got the following output { rawOutput: '\x1B]3008;start=4fb27c7c-c6d8-4ec7-8c20-ff23b602045f;machineid=7dd046ec2b534f99935f32f09024c84c;user=tinman;hostname=boolean;bootid=542d17de-1d58-4a96-915a-1a4f5fa87b27;pid=00000000000001139568;type=shell;cwd=/home/tinman\x1B\\\x1B_tinman@boolean:~\x1B\\eea2933de4f34b449b0d3ef019500f22{"SHELL":"/usr/bin/bash","HYPRLAND_CMD":"Hyprland --watchdog-fd 4","XDG_CONFIG_DIRS":"/etc/xdg","XDG_SESSION_PATH":"/org/freedesktop/DisplayManager/Session0","XDG_MENU_PREFIX":"hyprland-","GUM_CONFIRM_PROMPT_FOREGROUND":"6","XDG_BACKEND":"wayland","JAVA_HOME":"/home/tinman/.local/share/mise/installs/java/26.0.0","XDG_DATA_HOME":"/home/tinman/.local/share","GUM_CONFIRM_SELECTED_BACKGROUND":"2","INPUT_METHOD":"fcitx","XCOMPOSEFILE":"~/.XCompose","XDG_CONFIG_HOME":"/home/tinman/.config","OMARCHY_PATH":"/home/tinman/.local/share/omarchy","MEMORY_PRESSURE_WRITE":"c29tZSAyMDAwMDAgMjAwMDAwMAA=","ELECTRON_RUN_AS_NODE":"1","XMODIFIERS":"@im=fcitx","DESKTOP_SESSION":"hyprland-uwsm","ELECTRON_OZONE_PLATFORM_HINT":"wayland","NO_AT_BRIDGE":"1","XCURSOR_SIZE":"24","EDITOR":"nvim","XDG_SEAT":"seat0","PWD":"/home/tinman","XDG_SESSION_DESKTOP":"Hyprland","LOGNAME":"tinman","XDG_SESSION_TYPE":"wayland","SYSTEMD_EXEC_PID":"879408","TERMINAL":"xdg-terminal-exec","QT_STYLE_OVERRIDE":"kvantum","MOTD_SHOWN":"pam","HOME":"/home/tinman","LANG":"en_US.UTF-8","_JAVA_AWT_WM_NONREPARENTING":"1","XDG_CURRENT_DESKTOP":"Hyprland","MEMORY_PRESSURE_WATCH":"/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/elephant.service/memory.pressure","STARSHIP_SHELL":"bash","WAYLAND_DISPLAY":"wayland-1","__MISE_DIFF":"eAFrXpyfk9KwOC+1vHGll2OYY7yHv6/rTWP9jPzcVP2SzLzcxDx9vZz85MQc/eKMxKJU/dzM4lT9zLziksScnGL9rMSyRH0jMz0DPYMlBYklGZNumpOhVT8pM494jXn5Kan6RqZ6lnoGII0A6GJHCA","XDG_SEAT_PATH":"/org/freedesktop/DisplayManager/Seat0","INVOCATION_ID":"f125c80d449643e8b0d26e684791d124","MANAGERPID":"976","BAT_THEME":"ansi","CHROME_DESKTOP":"Lens.desktop","STARSHIP_SESSION_KEY":"1717262864839293","UWSM_WAIT_VARNAMES":"HYPRLAND_INSTANCE_SIGNATURE","QT_QPA_PLATFORM":"wayland;xcb","__MISE_ORIG_PATH":"/home/tinman/.local/share/omarchy/bin:/home/tinman/.local/share/mise/shims:/home/tinman/.local/share/omarchy/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/home/tinman/.local/bin","XDG_CACHE_HOME":"/home/tinman/.cache","SDL_IM_MODULE":"fcitx","XDG_SESSION_CLASS":"user","TERM":"screen-256color-bce","USER":"tinman","SDL_VIDEODRIVER":"wayland,x11","SUDO_EDITOR":"nvim","OZONE_PLATFORM":"wayland","__MISE_SESSION":"eAHqWpOTn5iSmhJfkp+fUzxhHZSXnJ+XlplePPGmqn5Gfm6qfklmXm5inr4eRFw/N7M4VR/C1ivJz81ZA2HHFySWZBRPWJyaV9a40ssxzDHew9/X9aYxqhk5+cmJOfrFgGUkFqVCDMrMKy5JzMkp1s9KLEvUNzLTM9AzWJ6Yk5lYnFrcsKoktSgxPi0zJ7V4wuryxJLkDAhnMpFO24ff8pt6WOVLEkugjispKi0uSU3RhfiweHFKZtEaZC1rUvPK4ssSi+IzEoszNiQZWxqmppkaJJkbJhuaWpitzUksSS0uiS8tSEksST0iwAAHjHNP9V0xAwDi25MW","HYPRLAND_INSTANCE_SIGNATURE":"521ece463c4a9d3d128670688a34756805a4328f_1776947409_1250222002","DISPLAY":":1","SHLVL":"1","MOZ_ENABLE_WAYLAND":"1","QT_IM_MODULE":"fcitx","XDG_VTNR":"1","XDG_SESSION_ID":"1","MANAGERPIDFDID":"977","XDG_STATE_HOME":"/home/tinman/.local/state","FC_FONTATIONS":"1","XDG_RUNTIME_DIR":"/run/user/1000","MKLROOT":"/opt/intel/oneapi/mkl/latest","DEBUGINFOD_URLS":"https://debuginfod.archlinux.org ","ELECTRON_NO_ATTACH_CONSOLE":"1","JOURNAL_STREAM":"9:1636133","MISE_SHELL":"bash","XDG_DATA_DIRS":"/usr/local/share:/usr/share","GDK_BACKEND":"wayland","PATH":"/home/tinman/.local/share/mise/installs/java/26.0.0/bin:/home/tinman/.local/share/mise/installs/node/25.9.0/bin:/home/tinman/.local/share/omarchy/bin:/home/tinman/.local/share/mise/shims:/home/tinman/.local/share/omarchy/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/home/tinman/.local/bin","GDK_SCALE":"2","DBUS_SESSION_BUS_ADDRESS":"unix:path=/run/user/1000/bus","MAIL":"/var/spool/mail/tinman","UWSM_FINALIZE_VARNAMES":"HYPRLAND_INSTANCE_SIGNATURE HYPRLAND_CMD HYPRCURSOR_THEME HYPRCURSOR_SIZE XCURSOR_SIZE XCURSOR_THEME","GUM_CONFIRM_UNSELECTED_FOREGROUND":"7","GUM_CONFIRM_UNSELECTED_BACKGROUND":"8","GUM_CONFIRM_SELECTED_FOREGROUND":"0","HYPRCURSOR_SIZE":"24","_":"/usr/share/lens/lens-desktop"}eea2933de4f34b449b0d3ef019500f22\n\x1B]3008;end=953ba75b-60e0-4cd0-b7bc-8fd9c7e079cb;exit=success\x1B\\\x1B]3008;start=4fb27c7c-c6d8-4ec7-8c20-ff23b602045f;machineid=7dd046ec2b534f99935f32f09024c84c;user=tinman;hostname=boolean;bootid=542d17de-1d58-4a96-915a-1a4f5fa87b27;pid=00000000000001139568;type=shell;cwd=/home/tinman\x1B\\\x1B_tinman@boolean:~\x1B\\' }
+2026-04-26T16:10:51.542Z info: 	[SHELL-SYNC]: Synced shell env at 2026-04-26T16:10:51.542Z
+2026-04-26T16:10:51.543Z debug: 	[SHELL-SYNC]: updated env { L: -1, D: [], W: null, X: Set(0) {}, q: 0, '$': 0, U: 0, G: 0, Ot: ji { cause: null }, tt: 'ComputedValue', At: undefined, bt: 0, derivation: [Function (anonymous)], kt: undefined, Mt: 0, Vt: undefined, Et: [Function: default], Nt: undefined, Rt: false, onBOL: undefined, onBUOL: undefined }
+2026-04-26T16:10:51.543Z info: 	[RUN-MANY-PERFORMANCE-LOGGING]: Running runnables for "on-load-of-application" took 260.89 ms.
+
+Individual runnables took:
+- environment-variables-main:setup-shell                                    	255.75 ms
+- lens-core-main:show-loading                                               	140.81 ms
+- lens-id:initialize-lens-cloud-status-store-runnable                       	71.57 ms 
+- token-refresher:start-token-refresher-on-load                             	67.69 ms 
+- lens-core-main:setup-deep-linking                                         	47.67 ms 
+- lens-core-main:start-tray                                                 	46.8 ms  
+- telemetry-for-cluster-connect-feature:start-tracking-cluster-connections  	45.51 ms 
+- lens-id:initialize-auth-token-store-runnable                              	26.82 ms 
+- lens-core-main:setup-main-window-visibility-after-activation              	23.1 ms  
+- token-refresher:start-for-force-token-refresh-startable-stoppable         	22.01 ms 
+- token-refresher:start-for-lens-cloud-status-update-startable-stoppable    	21.92 ms 
+- lens-cluster-status:start-for-update-lens-cloud-status-startable-stoppable	21.07 ms 
+- local-storage-feature:write-changed-local-storage                         	16.2 ms  
+- lens-core-main:setup-developer-tools-in-development-environment           	3.78 ms  
+- lens-core-main:start-reactive-tray-menu-icon                              	3.14 ms  
+- lens-core-main:start-reactive-tray-menu-items                             	3.04 ms  
+- lens-license:setup-lens-license                                           	2.87 ms  
+- application-menu-main:start-application-menu                              	0.59 ms  
+- lens-core-main:start-watching-if-update-should-happen-on-quit             	0.41 ms  
+- theme-main-feature:setup-system-theme-type-updater-emitter                	0.29 ms  
+- electron-main:setup-quit-on-power-shutdown                                	0.24 ms  
+- electron-main:start-syncing-theme-from-operating-system                   	0.23 ms  
+- user-preferences-main-feature:setup-sync-open-at-login-with-os            	0.15 ms  
+- lens-core-main:setup-intercept-unhandled-exceptions                       	0.03 ms  
+2026-04-26T16:10:51.577Z info: 	[LENS-CLI-MAIN]: [CLI] Registered command undefined teamwork
+2026-04-26T16:10:51.578Z info: 	[LENS-CLI-MAIN]: [CLI] Registered command undefined get-eks-token <cluster-name> <region> <profile>
+2026-04-26T16:10:51.578Z info: 	[LENS-CLI-MAIN]: [CLI] Registered command undefined get-aks-token <cluster-name> <resource-group> <subscription-id> <tenant-id>
+2026-04-26T16:10:51.578Z info: 	[LENS-CLI-MAIN]: [CLI] Registered command clusters connect <name>
+2026-04-26T16:10:51.578Z info: 	[LENS-CLI-MAIN]: [CLI] Registered command clusters ls
+2026-04-26T16:10:51.578Z info: 	[LENS-CLI-MAIN]: [CLI] Registered command undefined clusters
+2026-04-26T16:10:51.581Z info: 	[LENS-CLI-MAIN]: [CLI] Registered command teamwork get-exec-credential <spaceName> <clusterId>
+2026-04-26T16:10:51.581Z info: 	[LENS-CLI-MAIN]: [CLI] Registered command clusters disconnect <name>
+2026-04-26T16:10:51.581Z info: 	[LENS-CLI-MAIN]: [CLI] Registered command clusters show <name>
+2026-04-26T16:10:51.588Z info: 	[LENS-CORE-MAIN]: [LENS-PROXY]: Waiting for proxy initialization barrier…
+2026-04-26T16:10:51.588Z info: 	[ELECTRON-WINDOW]: Loading content for window "first-application-window" from url: https://lens.app:43905...
+2026-04-26T16:10:51.598Z info: 	[LENS-CORE-MAIN]: [LENS-PROXY]: Proxy initialization barrier resolved
+2026-04-26T16:10:51.598Z info: 	[KUBE-CONFIG-SYNC-MANAGER]: starting requested syncs
+2026-04-26T16:10:51.598Z info: 	[RUN-MANY-PERFORMANCE-LOGGING]: Running runnables for "after-window-is-opened" took 14.45 ms.
+
+Individual runnables took:
+- lens-core-main:show-dock-for-first-opened-window	0.02 ms
+2026-04-26T16:10:51.605Z debug: 	[CLOUD-SYNC-REPORTER]: [CLOUD-PROVIDER-SYNC] has cloud provider clis: 
+2026-04-26T16:10:51.611Z info: 	[KUBE-CONFIG-SYNC-MANAGER]: starting sync of file/folder { filePath: '/home/tinman/.config/Lens/kubeconfigs' }
+2026-04-26T16:10:51.612Z debug: 	[KUBE-CONFIG-SYNC-MANAGER]: 1 files/folders watched { files: [ '/home/tinman/.config/Lens/kubeconfigs' ] }
+2026-04-26T16:10:51.612Z info: 	[KUBE-CONFIG-SYNC-MANAGER]: starting sync of file/folder { filePath: '/home/tinman/.kube' }
+2026-04-26T16:10:51.612Z debug: 	[KUBE-CONFIG-SYNC-MANAGER]: 2 files/folders watched { files: [ '/home/tinman/.config/Lens/kubeconfigs', '/home/tinman/.kube' ] }
+2026-04-26T16:10:51.617Z warn: 	[KUBE-CONFIG-SYNC-MANAGER]: failed to start watching changes: Error: ENOENT: no such file or directory, stat '/home/tinman/.kube'
+2026-04-26T16:10:51.639Z error: 	[TOKEN-REFRESHER]: Unknown error .isAuthenticated() returns false
+2026-04-26T16:10:51.812Z info: 	[ELECTRON-WINDOW]: Window "first-application-window" loaded
+2026-04-26T16:10:51.868Z error: 	[TOKEN-REFRESHER]: Unknown error .isAuthenticated() returns false
+2026-04-26T16:10:52.299Z error: 	[TOKEN-REFRESHER]: Unknown error .isAuthenticated() returns false
+2026-04-26T16:10:53.134Z error: 	[TOKEN-REFRESHER]: Unknown error .isAuthenticated() returns false
+2026-04-26T16:10:54.767Z error: 	[TOKEN-REFRESHER]: Unknown error .isAuthenticated() returns false
+2026-04-26T16:10:58.000Z error: 	[TOKEN-REFRESHER]: Unknown error .isAuthenticated() returns false
+2026-04-26T16:11:01.601Z info: 	[RUN-MANY-PERFORMANCE-LOGGING]: Running runnables for "after-application-is-loaded-injection-token" took 10056.66 ms.
+
+Individual runnables took:
+- lens-core-main:show-initial-window                                 	10023.35 ms
+- lens-core-main:cleanup-legacy-local-storage-files                  	45.47 ms   
+- lens-cli-main:lens-cli-initialize-server                           	39.45 ms   
+- kube-config-sync-manager:start-for-kube-config-sync-manager        	35.18 ms   
+- cloud-sync-reporter:report-cloud-clis                              	26.62 ms   
+- telemetry-feature:start-for-daily-events                           	22.04 ms   
+- lens-core-main:start-checking-for-updates                          	21.01 ms   
+- telemetry-main-feature:identify-segment                            	19.91 ms   
+- telemetry-for-aws-eks:start-tracking-aws-clusters                  	19.52 ms   
+- telemetry-for-aws-eks:start-tracking-aws-profiles                  	19.47 ms   
+- entity-source-lens-spaces:register-cmd-get-exec-credential         	19.11 ms   
+- entity-source-lens-spaces:register-cmd-teamwork                    	18.53 ms   
+- cluster-cli-commands-register-main:cmd-register-cluster-disconnect 	18.36 ms   
+- aws-eks-cli-commands:get-eks-token-registration                    	18.3 ms    
+- azure-aks-cli-commands:get-aks-token-registration                  	18.16 ms   
+- cluster-cli-commands-register-main:cmd-register-cluster-show       	18.15 ms   
+- cluster-cli-commands-register-main:cmd-register-cluster-connect    	18.04 ms   
+- cluster-cli-commands-register-main:cmd-register-cluster-list       	17.79 ms   
+- cluster-cli-commands-register-main:cmd-register-clusters           	17.55 ms   
+- telemetry-main-feature:license-change-telemetry                    	5.18 ms    
+- lens-core-main:emit-current-version-to-analytics                   	5.15 ms    
+- lens-core-main:emit-service-start-to-event-bus                     	5.09 ms    
+- lens-cli-main:cli-register-win32-path                              	3.16 ms    
+- mcp-server-main:register-mcp-server-command                        	0.13 ms    
+- application:start-listening-for-anytime-after-application-is-loaded	0.11 ms    
+- cluster-connect-proxy-feature:initialize-cluster-proxy             	0.09 ms    
+- lens-id:setup-running-of-on-authenticated-callbacks                	0.08 ms    
+- profiling                                                          	0.01 ms    
+2026-04-26T16:11:01.601Z info: 	[ELECTRON-WINDOW]: webContents for "splash" has been destroyed
+2026-04-26T16:11:04.502Z error: 	[TOKEN-REFRESHER]: Unknown error .isAuthenticated() returns false
+2026-04-26T16:11:17.380Z error: 	[TOKEN-REFRESHER]: Unknown error .isAuthenticated() returns false
+2026-04-26T16:11:37.853Z info: 	[ELECTRON-WINDOW]: webContents for "first-application-window" has been destroyed
+2026-04-26T16:11:42.539Z info: 	[ELECTRON-WINDOW]: Loading content for window "splash" from file: /usr/share/lens/resources/app.asar/static/splash.html...
+2026-04-26T16:11:42.547Z info: 	[RUN-MANY-PERFORMANCE-LOGGING]: Running runnables for "after-window-is-opened" took 12.81 ms.
+
+Individual runnables took:
+- lens-core-main:show-dock-for-first-opened-window	0.04 ms
+2026-04-26T16:11:42.670Z info: 	[ELECTRON-WINDOW]: Window "splash" loaded
+2026-04-26T16:11:42.676Z info: 	[LENS-CORE-MAIN]: [LENS-PROXY]: Waiting for proxy initialization barrier…
+2026-04-26T16:11:42.677Z info: 	[ELECTRON-WINDOW]: Loading content for window "first-application-window" from url: https://lens.app:43905...
+2026-04-26T16:11:42.685Z info: 	[LENS-CORE-MAIN]: [LENS-PROXY]: Proxy initialization barrier resolved
+2026-04-26T16:11:42.685Z info: 	[RUN-MANY-PERFORMANCE-LOGGING]: Running runnables for "after-window-is-opened" took 13.32 ms.
+
+Individual runnables took:
+- lens-core-main:show-dock-for-first-opened-window	0.03 ms
+2026-04-26T16:11:43.086Z error: 	[TOKEN-REFRESHER]: Unknown error .isAuthenticated() returns false
+2026-04-26T16:11:50.569Z info: 	[ELECTRON-WINDOW]: Window "first-application-window" loaded
+2026-04-26T16:11:50.746Z info: 	[TELEMETRY-MAIN]: main-view create-tab
+2026-04-26T16:11:50.749Z info: 	[TELEMETRY-MAIN]: main-view select-tab
+2026-04-26T16:11:50.805Z info: 	[RUN-MANY-PERFORMANCE-LOGGING]: Running runnables for "after-root-frame-is-ready" took 0.56 ms.
+
+Individual runnables took:
+- lens-core-main:flag-renderer-as-loaded	0.06 ms
+2026-04-26T16:11:50.806Z info: 	[ELECTRON-WINDOW]: webContents for "splash" has been destroyed
+2026-04-26T16:11:50.905Z info: 	[TELEMETRY-MAIN]: main-view create-tab
+2026-04-26T16:11:50.908Z info: 	[TELEMETRY-MAIN]: main-view select-tab
+2026-04-26T16:12:02.906Z info: 	[TELEMETRY-MAIN]: activate-modal-activate telemetry
+2026-04-26T16:12:02.910Z info: 	[LENS-ID-AUTH]: AuthCallbackServer is listening on http://localhost:38403
+2026-04-26T16:12:02.911Z info: 	[LENS-ID-AUTH]: Showing auth modal with authorizationUrl https://app.k8slens.dev/auth/realms/lensCloud/protocol/openid-connect/auth?client_id=lens-extension&scope=openid+offline_access&response_type=code&redirect_uri=http%3A%2F%2Flocalhost%3A38403%2Flogin&state=0kqSo-_r90BWlaub9k5Xx4QGJ7MuUPS5VTpsxMseQ5c&response_mode=query&machine_id=6d6c1132d5f0aedf3d8e8572726cda83b534d6981bc4443a675cc7025e43770b
+2026-04-26T16:12:02.911Z debug: 	[ELECTRON]: Opening shell for url https://app.k8slens.dev/auth/realms/lensCloud/protocol/openid-connect/auth?client_id=lens-extension&scope=openid+offline_access&response_type=code&redirect_uri=http%3A%2F%2Flocalhost%3A38403%2Flogin&state=0kqSo-_r90BWlaub9k5Xx4QGJ7MuUPS5VTpsxMseQ5c&response_mode=query&machine_id=6d6c1132d5f0aedf3d8e8572726cda83b534d6981bc4443a675cc7025e43770b
+2026-04-26T16:12:34.390Z error: 	[TOKEN-REFRESHER]: Unknown error .isAuthenticated() returns false
+2026-04-26T16:12:44.120Z info: 	[LENS-ID-AUTH]: Calling login callback with code
+2026-04-26T16:12:44.120Z debug: 	[LENS-ID-AUTH]: Fetching auth tokens from https://app.k8slens.dev/auth/realms/lensCloud/protocol/openid-connect/token using redirect_uri: http://localhost:38403/login and client_id: lens-extension
+2026-04-26T16:12:44.351Z info: 	[LENS-ID-AUTH]: Stopping AuthCallbackServer on http://localhost:38403
+2026-04-26T16:12:44.491Z info: 	[TOKEN-REFRESHER]: Detect token expires in 28800s (28799509.000062943ms), set refresh interval.
+2026-04-26T16:12:44.492Z info: 	[TOKEN-REFRESHER]: Start token refresh iterator... scheduled next refresh 4/27/2026, 2:03:08 AM
+2026-04-26T16:12:44.645Z error: 	[TOKEN-REFRESHER]: Error: Tried to stop "token-refresh", but it is already stopped.
+2026-04-26T16:12:45.752Z debug: 	[KUBE-CONFIG-SYNC-MANAGER]: file changed { filePath: '/home/tinman/.config/Lens/kubeconfigs/lens-demo-cluster' }
+2026-04-26T16:12:45.756Z debug: 	[KUBE-CONFIG-SYNC-MANAGER]: File now has 1 entries { filePath: '/home/tinman/.config/Lens/kubeconfigs/lens-demo-cluster' }
+2026-04-26T16:12:45.756Z debug: 	[KUBE-CONFIG-SYNC-MANAGER]: Added new cluster from sync { filePath: '/home/tinman/.config/Lens/kubeconfigs/lens-demo-cluster', contextName: 'demo-k8s' }
+2026-04-26T16:12:45.756Z debug: 	[KUBE-CONFIG-SYNC-MANAGER]: Finished computing diff { filePath: '/home/tinman/.config/Lens/kubeconfigs/lens-demo-cluster' }
+2026-04-26T16:12:45.969Z info: 	[BASE-STORE]: saving /home/tinman/.config/Lens/lens-cluster-store.json...
+2026-04-26T16:12:55.838Z info: 	[PROTOCOL ROUTER]: routing lens://app/login-success
+2026-04-26T16:12:55.839Z info: 	[PROTOCOL ROUTER]: No handler found { url: 'lens://app/login-success' }
+2026-04-26T16:12:55.844Z info: 	[TOKEN-REFRESHER]: forceRefresh() refreshing tokens...
+2026-04-26T16:12:56.324Z info: 	[TOKEN-REFRESHER]: Successfully got new TokenSet
+2026-04-26T16:12:56.325Z info: 	[TOKEN-REFRESHER]: Estimated time difference between client and server is 0 seconds
+2026-04-26T16:12:56.325Z info: 	[TOKEN-REFRESHER]: Refresh(). got new tokens.. rescheduled next refresh 4/27/2026, 2:03:20 AM
+2026-04-26T16:12:56.334Z info: 	[TOKEN-REFRESHER]: New tokens saved to store...
+2026-04-26T16:13:07.163Z info: 	[TELEMETRY-MAIN]: onboarding-wizard next
+2026-04-26T16:13:11.689Z info: 	[TELEMETRY-MAIN]: integrations local-kubeconfig-sources-table-expand
+2026-04-26T16:13:25.374Z info: 	[TELEMETRY-MAIN]: onboarding-wizard next
+2026-04-26T16:13:38.916Z info: 	[TELEMETRY-MAIN]: onboarding-wizard next
+2026-04-26T16:13:49.383Z info: 	[TELEMETRY-MAIN]: onboarding-wizard back
+2026-04-26T16:13:50.489Z info: 	[TELEMETRY-MAIN]: integrations add-open-ai-compatible-provider-instance
+2026-04-26T16:13:50.501Z info: 	[TELEMETRY-MAIN]: prism provider-instance-modal-open
+2026-04-26T16:13:56.624Z info: 	[TELEMETRY-MAIN]: prism provider-instance-modal-close
+2026-04-26T16:13:58.153Z info: 	[TELEMETRY-MAIN]: onboarding-wizard next
+2026-04-26T16:14:17.022Z info: 	[TOKEN-REFRESHER]: Successfully got new TokenSet
+2026-04-26T16:14:17.023Z info: 	[TOKEN-REFRESHER]: Estimated time difference between client and server is -102 seconds
+2026-04-26T16:14:17.023Z info: 	[TOKEN-REFRESHER]: Refresh(). got new tokens.. rescheduled next refresh 4/27/2026, 2:03:01 AM
+2026-04-26T16:14:17.032Z info: 	[TOKEN-REFRESHER]: New tokens saved to store...
+2026-04-26T16:14:17.699Z info: 	[TELEMETRY-MAIN]: onboarding-wizard complete
+2026-04-26T16:15:05.731Z info: 	[TELEMETRY-MAIN]: main-view select-tab
+2026-04-26T16:16:31.105Z info: 	[CLUSTER-MANAGER-MAIN]: Ensuring cluster connection is active { clusterId: '007030de26db6bbe1185d74d32c699b1', connectionStatus: 'disconnected' }
+2026-04-26T16:16:31.106Z info: 	[INTERNAL-PROXY-MAIN]: Connection Update { update: 'Starting connection ...', clusterId: '007030de26db6bbe1185d74d32c699b1' }
+2026-04-26T16:16:31.353Z info: 	[INTERNAL-PROXY-MAIN]: Connection Update { update: 'Authentication proxy started', clusterId: '007030de26db6bbe1185d74d32c699b1' }
+2026-04-26T16:16:31.354Z info: 	[INTERNAL-PROXY-MAIN]: Port 42771 is being used for clusterId="007030de26db6bbe1185d74d32c699b1" kube auth proxy
+2026-04-26T16:16:31.354Z info: 	[INTERNAL-PROXY-MAIN]: Connection Update { update: 'Refreshing connection status ...', clusterId: '007030de26db6bbe1185d74d32c699b1' }
+2026-04-26T16:16:31.597Z info: 	[INTERNAL-PROXY-MAIN]: Connection Update { update: 'Refreshing cluster accessibility ...', clusterId: '007030de26db6bbe1185d74d32c699b1' }
+2026-04-26T16:16:31.597Z info: 	[CLUSTER-MANAGER-MAIN]: refreshAccessibility { clusterId: '007030de26db6bbe1185d74d32c699b1', connectionStatus: 'access-granted' }
+2026-04-26T16:16:31.663Z debug: 	[INTERNAL-PROXY]: [JSON-API] request POST https://127.0.0.1:43905/api-kube/apis/authorization.k8s.io/v1/selfsubjectaccessreviews { data: { kind: 'SelfSubjectAccessReview', apiVersion: 'authorization.k8s.io/v1', metadata: { managedFields: [Array] }, spec: { resourceAttributes: [Object] }, status: { allowed: false } }, reqInit: { method: 'post', headers: { 'content-type': 'application/json', host: '007030de26db6bbe1185d74d32c699b1.lens.app:43905' }, body: '{"spec":{"resourceAttributes":{"namespace":"kube-system","resource":"*","verb":"create"}},"kind":"SelfSubjectAccessReview","apiVersion":"authorization.k8s.io/v1","metadata":{}}' } }
+2026-04-26T16:16:31.691Z info: 	[BASE-STORE]: saving /home/tinman/.config/Lens/lens-cluster-store.json...
+2026-04-26T16:16:31.725Z debug: 	[INTERNAL-PROXY]: [JSON-API] request POST https://127.0.0.1:43905/api-kube/apis/authorization.k8s.io/v1/selfsubjectaccessreviews { data: { kind: 'SelfSubjectAccessReview', apiVersion: 'authorization.k8s.io/v1', metadata: { managedFields: [Array] }, spec: { resourceAttributes: [Object] }, status: { allowed: false } }, reqInit: { method: 'post', headers: { 'content-type': 'application/json', host: '007030de26db6bbe1185d74d32c699b1.lens.app:43905' }, body: '{"spec":{"resourceAttributes":{"verb":"watch","resource":"*"}},"kind":"SelfSubjectAccessReview","apiVersion":"authorization.k8s.io/v1","metadata":{}}' } }
+2026-04-26T16:16:31.789Z debug: 	[INTERNAL-PROXY]: [JSON-API] request GET https://127.0.0.1:43905/api-kube/api/v1/namespaces {
+  data: {
+    kind: 'NamespaceList',
+    apiVersion: 'v1',
+    metadata: { resourceVersion: '276049806' },
+    items: [
+      [Object], [Object],
+      [Object], [Object],
+      [Object], [Object],
+      [Object], [Object],
+      [Object], [Object],
+      [Object]
+    ]
+  },
+  reqInit: { method: 'get', headers: { 'content-type': 'application/json', host: '007030de26db6bbe1185d74d32c699b1.lens.app:43905' } }
+}
+2026-04-26T16:16:32.391Z debug: 	[INTERNAL-PROXY]: [JSON-API] request POST https://127.0.0.1:43905/api-kube/apis/authorization.k8s.io/v1/selfsubjectrulesreviews { data: { kind: 'SelfSubjectRulesReview', apiVersion: 'authorization.k8s.io/v1', metadata: {}, spec: {}, status: { resourceRules: [Array], nonResourceRules: [Array], incomplete: true, evaluationError: 'webhook authorizer does not support user rule resolution' } }, reqInit: { method: 'post', headers: { 'content-type': 'application/json', host: '007030de26db6bbe1185d74d32c699b1.lens.app:43905' }, body: '{"spec":{"namespace":"amazon-guardduty"},"kind":"SelfSubjectRulesReview","apiVersion":"authorization.k8s.io/v1","metadata":{}}' } }
+2026-04-26T16:16:32.392Z warn: 	[CLUSTER-MANAGER-MAIN]: allowing all resources in namespace="amazon-guardduty" due to incomplete SelfSubjectRulesReview: webhook authorizer does not support user rule resolution
+2026-04-26T16:16:32.412Z debug: 	[CLUSTER-MANAGER-MAIN]: refreshed accessibility data {
+  allowedNamespaces: [ 'amazon-guardduty', 'cert-manager', 'default', 'demo-k8s', 'kube-node-lease', 'kube-public', 'kube-system', 'lens-metrics', 'sock-shop', 'trivy-system', 'trivy-temp' ],
+  knownResources: [
+    '/api/bindings',                                                        '/api/componentstatuses',
+    '/api/configmaps',                                                      '/api/endpoints',
+    '/api/events',                                                          '/api/limitranges',
+    '/api/namespaces',                                                      '/api/namespaces/finalize',
+    '/api/namespaces/status',                                               '/api/nodes',
+    '/api/nodes/proxy',                                                     '/api/nodes/status',
+    '/api/persistentvolumeclaims',                                          '/api/persistentvolumeclaims/status',
+    '/api/persistentvolumes',                                               '/api/persistentvolumes/status',
+    '/api/pods',                                                            '/api/pods/attach',
+    '/api/pods/binding',                                                    '/api/pods/ephemeralcontainers',
+    '/apis/policy/pods/eviction',                                           '/api/pods/exec',
+    '/api/pods/log',                                                        '/api/pods/portforward',
+    '/api/pods/proxy',                                                      '/api/pods/resize',
+    '/api/pods/status',                                                     '/api/podtemplates',
+    '/api/replicationcontrollers',                                          '/apis/autoscaling/replicationcontrollers/scale',
+    '/api/replicationcontrollers/status',                                   '/api/resourcequotas',
+    '/api/resourcequotas/status',                                           '/api/secrets',
+    '/api/serviceaccounts',                                                 '/apis/authentication.k8s.io/serviceaccounts/token',
+    '/api/services',                                                        '/api/services/proxy',
+    '/api/services/status',                                                 '/apis/apiregistration.k8s.io/apiservices',
+    '/apis/apiregistration.k8s.io/apiservices/status',                      '/apis/apps/controllerrevisions',
+    '/apis/apps/daemonsets',                                                '/apis/apps/daemonsets/status',
+    '/apis/apps/deployments',                                               '/apis/autoscaling/deployments/scale',
+    '/apis/apps/deployments/status',                                        '/apis/apps/replicasets',
+    '/apis/autoscaling/replicasets/scale',                                  '/apis/apps/replicasets/status',
+    '/apis/apps/statefulsets',                                              '/apis/autoscaling/statefulsets/scale',
+    '/apis/apps/statefulsets/status',                                       '/apis/events.k8s.io/events',
+    '/apis/authentication.k8s.io/selfsubjectreviews',                       '/apis/authentication.k8s.io/tokenreviews',
+    '/apis/authorization.k8s.io/localsubjectaccessreviews',                 '/apis/authorization.k8s.io/selfsubjectaccessreviews',
+    '/apis/authorization.k8s.io/selfsubjectrulesreviews',                   '/apis/authorization.k8s.io/subjectaccessreviews',
+    '/apis/autoscaling/horizontalpodautoscalers',                           '/apis/autoscaling/horizontalpodautoscalers/status',
+    '/apis/batch/cronjobs',                                                 '/apis/batch/cronjobs/status',
+    '/apis/batch/jobs',                                                     '/apis/batch/jobs/status',
+    '/apis/certificates.k8s.io/certificatesigningrequests',                 '/apis/certificates.k8s.io/certificatesigningrequests/approval',
+    '/apis/certificates.k8s.io/certificatesigningrequests/status',          '/apis/networking.k8s.io/ingressclasses',
+    '/apis/networking.k8s.io/ingresses',                                    '/apis/networking.k8s.io/ingresses/status',
+    '/apis/networking.k8s.io/ipaddresses',                                  '/apis/networking.k8s.io/networkpolicies',
+    '/apis/networking.k8s.io/servicecidrs',                                 '/apis/networking.k8s.io/servicecidrs/status',
+    '/apis/policy/poddisruptionbudgets',                                    '/apis/policy/poddisruptionbudgets/status',
+    '/apis/rbac.authorization.k8s.io/clusterrolebindings',                  '/apis/rbac.authorization.k8s.io/clusterroles',
+    '/apis/rbac.authorization.k8s.io/rolebindings',                         '/apis/rbac.authorization.k8s.io/roles',
+    '/apis/storage.k8s.io/csidrivers',                                      '/apis/storage.k8s.io/csinodes',
+    '/apis/storage.k8s.io/csistoragecapacities',                            '/apis/storage.k8s.io/storageclasses',
+    '/apis/storage.k8s.io/volumeattachments',                               '/apis/storage.k8s.io/volumeattachments/status',
+    '/apis/storage.k8s.io/volumeattributesclasses',                         '/apis/admissionregistration.k8s.io/mutatingwebhookconfigurations',
+    '/apis/admissionregistration.k8s.io/validatingadmissionpolicies',       '/apis/admissionregistration.k8s.io/validatingadmissionpolicies/status',
+    '/apis/admissionregistration.k8s.io/validatingadmissionpolicybindings', '/apis/admissionregistration.k8s.io/validatingwebhookconfigurations',
+    '/apis/apiextensions.k8s.io/customresourcedefinitions',                 '/apis/apiextensions.k8s.io/customresourcedefinitions/status',
+    '/apis/scheduling.k8s.io/priorityclasses',                              '/apis/coordination.k8s.io/leases',
+    '/apis/node.k8s.io/runtimeclasses',                                     '/apis/discovery.k8s.io/endpointslices',
+    ... 42 more items
+  ],
+  resourcesToShow: [
+    '/api/bindings',                                                        '/api/componentstatuses',
+    '/api/configmaps',                                                      '/api/endpoints',
+    '/api/events',                                                          '/api/limitranges',
+    '/api/namespaces',                                                      '/api/namespaces/finalize',
+    '/api/namespaces/status',                                               '/api/nodes',
+    '/api/nodes/proxy',                                                     '/api/nodes/status',
+    '/api/persistentvolumeclaims',                                          '/api/persistentvolumeclaims/status',
+    '/api/persistentvolumes',                                               '/api/persistentvolumes/status',
+    '/api/pods',                                                            '/api/pods/attach',
+    '/api/pods/binding',                                                    '/api/pods/ephemeralcontainers',
+    '/apis/policy/pods/eviction',                                           '/api/pods/exec',
+    '/api/pods/log',                                                        '/api/pods/portforward',
+    '/api/pods/proxy',                                                      '/api/pods/resize',
+    '/api/pods/status',                                                     '/api/podtemplates',
+    '/api/replicationcontrollers',                                          '/apis/autoscaling/replicationcontrollers/scale',
+    '/api/replicationcontrollers/status',                                   '/api/resourcequotas',
+    '/api/resourcequotas/status',                                           '/api/secrets',
+    '/api/serviceaccounts',                                                 '/apis/authentication.k8s.io/serviceaccounts/token',
+    '/api/services',                                                        '/api/services/proxy',
+    '/api/services/status',                                                 '/apis/apiregistration.k8s.io/apiservices',
+    '/apis/apiregistration.k8s.io/apiservices/status',                      '/apis/apps/controllerrevisions',
+    '/apis/apps/daemonsets',                                                '/apis/apps/daemonsets/status',
+    '/apis/apps/deployments',                                               '/apis/autoscaling/deployments/scale',
+    '/apis/apps/deployments/status',                                        '/apis/apps/replicasets',
+    '/apis/autoscaling/replicasets/scale',                                  '/apis/apps/replicasets/status',
+    '/apis/apps/statefulsets',                                              '/apis/autoscaling/statefulsets/scale',
+    '/apis/apps/statefulsets/status',                                       '/apis/events.k8s.io/events',
+    '/apis/authentication.k8s.io/selfsubjectreviews',                       '/apis/authentication.k8s.io/tokenreviews',
+    '/apis/authorization.k8s.io/localsubjectaccessreviews',                 '/apis/authorization.k8s.io/selfsubjectaccessreviews',
+    '/apis/authorization.k8s.io/selfsubjectrulesreviews',                   '/apis/authorization.k8s.io/subjectaccessreviews',
+    '/apis/autoscaling/horizontalpodautoscalers',                           '/apis/autoscaling/horizontalpodautoscalers/status',
+    '/apis/batch/cronjobs',                                                 '/apis/batch/cronjobs/status',
+    '/apis/batch/jobs',                                                     '/apis/batch/jobs/status',
+    '/apis/certificates.k8s.io/certificatesigningrequests',                 '/apis/certificates.k8s.io/certificatesigningrequests/approval',
+    '/apis/certificates.k8s.io/certificatesigningrequests/status',          '/apis/networking.k8s.io/ingressclasses',
+    '/apis/networking.k8s.io/ingresses',                                    '/apis/networking.k8s.io/ingresses/status',
+    '/apis/networking.k8s.io/ipaddresses',                                  '/apis/networking.k8s.io/networkpolicies',
+    '/apis/networking.k8s.io/servicecidrs',                                 '/apis/networking.k8s.io/servicecidrs/status',
+    '/apis/policy/poddisruptionbudgets',                                    '/apis/policy/poddisruptionbudgets/status',
+    '/apis/rbac.authorization.k8s.io/clusterrolebindings',                  '/apis/rbac.authorization.k8s.io/clusterroles',
+    '/apis/rbac.authorization.k8s.io/rolebindings',                         '/apis/rbac.authorization.k8s.io/roles',
+    '/apis/storage.k8s.io/csidrivers',                                      '/apis/storage.k8s.io/csinodes',
+    '/apis/storage.k8s.io/csistoragecapacities',                            '/apis/storage.k8s.io/storageclasses',
+    '/apis/storage.k8s.io/volumeattachments',                               '/apis/storage.k8s.io/volumeattachments/status',
+    '/apis/storage.k8s.io/volumeattributesclasses',                         '/apis/admissionregistration.k8s.io/mutatingwebhookconfigurations',
+    '/apis/admissionregistration.k8s.io/validatingadmissionpolicies',       '/apis/admissionregistration.k8s.io/validatingadmissionpolicies/status',
+    '/apis/admissionregistration.k8s.io/validatingadmissionpolicybindings', '/apis/admissionregistration.k8s.io/validatingwebhookconfigurations',
+    '/apis/apiextensions.k8s.io/customresourcedefinitions',                 '/apis/apiextensions.k8s.io/customresourcedefinitions/status',
+    '/apis/scheduling.k8s.io/priorityclasses',                              '/apis/coordination.k8s.io/leases',
+    '/apis/node.k8s.io/runtimeclasses',                                     '/apis/discovery.k8s.io/endpointslices',
+    ... 42 more items
+  ],
+  status: 'access-granted',
+  isAdmin: false,
+  isGlobalWatchEnabled: false
+}
+2026-04-26T16:16:32.413Z info: 	[CLUSTER-MANAGER-MAIN]: refreshMetadata { clusterId: '007030de26db6bbe1185d74d32c699b1', connectionStatus: 'access-granted' }
+2026-04-26T16:16:32.636Z info: 	[BASE-STORE]: saving /home/tinman/.config/Lens/lens-cluster-store.json...
+2026-04-26T16:17:10.136Z info: 	[TELEMETRY-MAIN]: keyboard-shortcut invoke
+2026-04-26T16:17:10.276Z info: 	[TELEMETRY-MAIN]: keyboard-shortcut invoke
+2026-04-26T16:17:10.419Z info: 	[TELEMETRY-MAIN]: keyboard-shortcut invoke
+2026-04-26T16:17:10.538Z info: 	[TELEMETRY-MAIN]: keyboard-shortcut invoke
+2026-04-26T17:01:14.882Z info: 	[ELECTRON-WINDOW]: webContents for "first-application-window" has been destroyed
+2026-04-26T21:05:28.342Z warn: 	[LENS-CLUSTER-STATUS]: isLensCloudStatusOk returns false
+2026-04-26T21:05:28.343Z info: 	[TOKEN-REFRESHER]: Token refresh iterator stopped by ok from false => true
+2026-04-27T07:29:00.096Z warn: 	[LENS-CLUSTER-STATUS]: isLensCloudStatusOk returns false
+2026-04-27T07:29:20.089Z warn: 	[LENS-CLUSTER-STATUS]: isLensCloudStatusOk returns false
+2026-04-27T07:29:37.198Z info: 	[TOKEN-REFRESHER]: Token is already expired, refresh right away
+2026-04-27T07:29:37.511Z info: 	[TOKEN-REFRESHER]: Successfully got new TokenSet
+2026-04-27T07:29:37.512Z info: 	[TOKEN-REFRESHER]: Estimated time difference between client and server is -1 seconds
+2026-04-27T07:29:37.516Z info: 	[TOKEN-REFRESHER]: Refresh(). got new tokens.. rescheduled next refresh 4/27/2026, 5:20:00 PM
+2026-04-27T07:29:37.517Z info: 	[TOKEN-REFRESHER]: Start token refresh iterator... scheduled next refresh 4/27/2026, 5:20:00 PM
+2026-04-27T07:29:37.523Z info: 	[TOKEN-REFRESHER]: New tokens saved to store...
+2026-04-27T15:20:01.510Z info: 	[TOKEN-REFRESHER]: TokenRefreshIterator refreshing tokens...
+2026-04-27T15:20:01.960Z info: 	[TOKEN-REFRESHER]: Successfully got new TokenSet
+2026-04-27T15:20:01.960Z info: 	[TOKEN-REFRESHER]: Estimated time difference between client and server is 0 seconds
+2026-04-27T15:20:01.960Z info: 	[TOKEN-REFRESHER]: Refresh(). got new tokens.. rescheduled next refresh 4/28/2026, 1:10:25 AM
+2026-04-27T15:20:01.961Z debug: 	[TOKEN-REFRESHER]: tokenRefreshIterator got new tokens.. rescheduled next refresh 4/28/2026, 1:10:25 AM
+2026-04-27T15:20:01.967Z info: 	[TOKEN-REFRESHER]: New tokens saved to store...
+2026-04-28T14:34:34.096Z info: 	[TOKEN-REFRESHER]: TokenRefreshIterator refreshing tokens...
+2026-04-28T14:34:34.259Z error: 	[TOKEN-REFRESHER]: Network status check failed for https://app.k8slens.dev/auth/realms/lensCloud/protocol/openid-connect/certs
+2026-04-28T14:34:37.387Z warn: 	[LENS-CLUSTER-STATUS]: isLensCloudStatusOk returns false
+2026-04-28T14:34:37.388Z info: 	[TOKEN-REFRESHER]: Token refresh iterator stopped by ok from false => true
+2026-04-28T14:34:37.389Z info: 	[TOKEN-REFRESHER]: Network status iterator stopped by ok from false => true
+2026-04-28T14:34:39.274Z error: 	[TOKEN-REFRESHER]: Unknown error getaddrinfo EAI_AGAIN keycloak.k8slens.dev { errno: -3001, code: 'EAI_AGAIN', syscall: 'getaddrinfo', hostname: 'keycloak.k8slens.dev' }
+2026-04-28T14:34:39.377Z error: 	[TOKEN-REFRESHER]: Network status check failed for https://app.k8slens.dev/auth/realms/lensCloud/protocol/openid-connect/certs
+2026-04-28T14:34:44.380Z error: 	[TOKEN-REFRESHER]: Network status check failed for https://app.k8slens.dev/auth/realms/lensCloud/protocol/openid-connect/certs
+2026-04-28T14:34:49.383Z error: 	[TOKEN-REFRESHER]: Network status check failed for https://app.k8slens.dev/auth/realms/lensCloud/protocol/openid-connect/certs
+2026-04-28T14:34:54.476Z info: 	[TOKEN-REFRESHER]: Token is already expired, refresh right away
+2026-04-28T14:34:54.841Z info: 	[TOKEN-REFRESHER]: Successfully got new TokenSet
+2026-04-28T14:34:54.842Z info: 	[TOKEN-REFRESHER]: Estimated time difference between client and server is -1 seconds
+2026-04-28T14:34:54.847Z info: 	[TOKEN-REFRESHER]: Refresh(). got new tokens.. rescheduled next refresh 4/29/2026, 12:25:17 AM
+2026-04-28T14:34:54.850Z info: 	[TOKEN-REFRESHER]: Start token refresh iterator... scheduled next refresh 4/29/2026, 12:25:17 AM
+2026-04-28T14:34:54.855Z info: 	[TOKEN-REFRESHER]: New tokens saved to store...
+2026-04-28T14:34:54.869Z info: 	[TOKEN-REFRESHER]: Successfully got new TokenSet
+2026-04-28T14:34:54.869Z info: 	[TOKEN-REFRESHER]: Estimated time difference between client and server is -11 seconds
+2026-04-28T14:34:54.870Z info: 	[TOKEN-REFRESHER]: Refresh(). got new tokens.. rescheduled next refresh 4/29/2026, 12:25:08 AM
+2026-04-28T14:34:54.875Z info: 	[TOKEN-REFRESHER]: New tokens saved to store...

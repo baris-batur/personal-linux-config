@@ -1,0 +1,150 @@
+2026-04-26T16:10:30.912Z info: 	Starting v2026.4.151333-latest of Lens...
+2026-04-26T16:10:30.938Z info: 	[LOCAL-STORAGE]: initialized
+2026-04-26T16:10:30.961Z info: 	[PERSISTENT-STORAGE]: Running 5.0.0-alpha.3 migration for /home/tinman/.config/Lens/lens-user-store.json
+2026-04-26T16:10:30.963Z info: 	[PERSISTENT-STORAGE]: Running 5.0.3-beta.1 migration for /home/tinman/.config/Lens/lens-user-store.json
+2026-04-26T16:10:30.964Z info: 	[PERSISTENT-STORAGE]: Running 6.5.1 migration for /home/tinman/.config/Lens/lens-user-store.json
+2026-04-26T16:10:30.965Z debug: 	[USER-PREFERENCES]: fromStore() { preferences: {} }
+2026-04-26T16:10:30.966Z debug: 	[LENS-USER-STORE]: LOADED from /home/tinman/.config/Lens/lens-user-store.json
+2026-04-26T16:10:30.967Z info: 	[BASE-STORE]: saving /home/tinman/.config/Lens/lens-user-store.json...
+2026-04-26T16:10:30.969Z info: 	[PERSISTENT-STORAGE]: Running 5.0.0-beta.10 migration for /home/tinman/.config/Lens/lens-cluster-store.json
+2026-04-26T16:10:30.970Z info: 	[PERSISTENT-STORAGE]: Running 5.0.0-beta.13 migration for /home/tinman/.config/Lens/lens-cluster-store.json
+2026-04-26T16:10:30.972Z info: 	[PERSISTENT-STORAGE]: Running 6.6.0 migration for /home/tinman/.config/Lens/lens-cluster-store.json
+2026-04-26T16:10:30.973Z info: 	[PERSISTENT-STORAGE]: Running 7.0.0 migration for /home/tinman/.config/Lens/lens-cluster-store.json
+2026-04-26T16:10:30.975Z debug: 	[LENS-CLUSTER-STORE]: LOADED from /home/tinman/.config/Lens/lens-cluster-store.json
+2026-04-26T16:10:30.975Z info: 	[BASE-STORE]: saving /home/tinman/.config/Lens/lens-cluster-store.json...
+2026-04-26T16:10:30.986Z info: 	[MACHINE-ID-MAIN]: Migrating machine id storage
+2026-04-26T16:10:30.989Z info: 	[MACHINE-ID-MAIN]: Computing machine id
+2026-04-26T16:10:31.022Z info: 	🔌 Starting LensProxy
+2026-04-26T16:10:31.027Z info: 	[INTERNAL-PROXY-MAIN]: Proxy server has started at 127.0.0.1:41501
+2026-04-26T16:10:31.029Z info: 	🔎 Testing LensProxy connection ...
+2026-04-26T16:10:31.069Z info: 	[RUN-MANY-PERFORMANCE-LOGGING]: Running runnables for "after-window-is-opened" took 5.53 ms.
+
+Individual runnables took:
+- lens-core-main:show-dock-for-first-opened-window	0.07 ms
+2026-04-26T16:10:31.088Z info: 	⚡ LensProxy connection OK
+2026-04-26T16:10:31.088Z info: 	[RUN-MANY-PERFORMANCE-LOGGING]: Running runnables for "before-application-is-loading-injection-token" took 180.66 ms.
+
+Individual runnables took:
+- internal-proxy-main:run-setup-lens-proxy                 	176.68 ms
+- lens-core-main:setup-internal-proxy-bypass               	75.22 ms 
+- cluster-common:storage-initialization                    	70 ms    
+- lens-core-main:setup-cluster-state-broadcasting          	69.55 ms 
+- user-preferences:storage-initialization                  	58.17 ms 
+- local-storage-feature:run-initialization-of-local-storage	28.19 ms 
+- lens-core-main:setup-system-ca                           	2.63 ms  
+- messaging:start-listening-of-channels                    	1.46 ms  
+- lens-core-main:log-version-on-start                      	0.66 ms  
+- electron-main:setup-runnables-after-update-is-downloaded 	0.46 ms  
+2026-04-26T16:10:31.094Z info: 	🐚 Syncing shell environment
+2026-04-26T16:10:31.095Z info: 	[UNIX-SHELL-ENV]: running against /usr/bin/bash { command: ` '/usr/share/lens/lens-desktop' -p '"c02d817fc750490d98a614f8189384f6" + JSON.stringify(process.env) + "c02d817fc750490d98a614f8189384f6"'`, shellArgs: [ '-l', '-i' ] }
+2026-04-26T16:10:31.118Z info: 	[ELECTRON-WINDOW]: Loading content for window "splash" from file: /usr/share/lens/resources/app.asar/static/splash.html...
+2026-04-26T16:10:31.133Z info: 	📟 Setting protocol client for lens://
+2026-04-26T16:10:31.157Z info: 	📟 Protocol client register failed ❗
+2026-04-26T16:10:31.158Z info: 	[RUN-MANY-PERFORMANCE-LOGGING]: Running runnables for "after-window-is-opened" took 45.86 ms.
+
+Individual runnables took:
+- lens-core-main:show-dock-for-first-opened-window	0.02 ms
+2026-04-26T16:10:31.169Z error: 	[LENS-ID]: Error: Error while encrypting the text provided to safeStorage.encryptString. Encryption is not available.
+2026-04-26T16:10:31.173Z info: 	[LENS-ID]: auth-token-store encrypted file doesn't exist and encryption not available, disabling encryption
+2026-04-26T16:10:31.190Z info: 	[TOKEN-REFRESHER]: forceRefresh() refreshing tokens...
+2026-04-26T16:10:31.199Z error: 	[TOKEN-REFRESHER]: Unknown error Refresh token missing.
+2026-04-26T16:10:31.199Z error: 	[TOKEN-REFRESHER]: Error: Refresh token missing.
+2026-04-26T16:10:31.199Z warn: 	[TOKEN-REFRESHER]: Couldn't refresh tokens, starting token refresher later.
+2026-04-26T16:10:31.199Z error: 	[TOKEN-REFRESHER]: Error: Refresh token missing.
+2026-04-26T16:10:31.250Z info: 	[ELECTRON-WINDOW]: Window "splash" loaded
+2026-04-26T16:10:31.346Z warn: 	[TOKEN-REFRESHER]: Not authenticated, tokenRefresher not started.
+2026-04-26T16:10:31.352Z error: 	[TOKEN-REFRESHER]: Unknown error .isAuthenticated() returns false
+2026-04-26T16:10:31.373Z debug: 	[UNIX-SHELL-ENV]: got the following output { rawOutput: '\x1B]3008;start=a996fa00-c188-4eee-a37b-450133e159eb;machineid=7dd046ec2b534f99935f32f09024c84c;user=tinman;hostname=boolean;bootid=542d17de-1d58-4a96-915a-1a4f5fa87b27;pid=00000000000001138997;type=shell;cwd=/home/tinman/Desktop/notes\x1B\\\x1B_tinman@boolean:~/Desktop/notes\x1B\\c02d817fc750490d98a614f8189384f6{"SHELL":"/usr/bin/bash","WINDOWID":"94147837797984","COLORTERM":"truecolor","HYPRLAND_CMD":"Hyprland --watchdog-fd 4","XDG_CONFIG_DIRS":"/etc/xdg","XDG_SESSION_PATH":"/org/freedesktop/DisplayManager/Session0","XDG_MENU_PREFIX":"hyprland-","GUM_CONFIRM_PROMPT_FOREGROUND":"6","XDG_BACKEND":"wayland","JAVA_HOME":"/home/tinman/.local/share/mise/installs/java/26.0.0","XDG_DATA_HOME":"/home/tinman/.local/share","GUM_CONFIRM_SELECTED_BACKGROUND":"2","INPUT_METHOD":"fcitx","XCOMPOSEFILE":"~/.XCompose","XDG_CONFIG_HOME":"/home/tinman/.config","OMARCHY_PATH":"/home/tinman/.local/share/omarchy","MEMORY_PRESSURE_WRITE":"c29tZSAyMDAwMDAgMjAwMDAwMAA=","ELECTRON_RUN_AS_NODE":"1","XMODIFIERS":"@im=fcitx","DESKTOP_SESSION":"hyprland-uwsm","ELECTRON_OZONE_PLATFORM_HINT":"wayland","HL_INITIAL_WORKSPACE_TOKEN":"e71b8f9c-d2bd-4611-ae25-dcba324649d5","NO_AT_BRIDGE":"1","XCURSOR_SIZE":"24","EDITOR":"nvim","XDG_SEAT":"seat0","PWD":"/home/tinman/Desktop/notes","LOGNAME":"tinman","XDG_SESSION_DESKTOP":"Hyprland","XDG_SESSION_TYPE":"wayland","SYSTEMD_EXEC_PID":"1112","TERMINAL":"xdg-terminal-exec","QT_STYLE_OVERRIDE":"kvantum","MOTD_SHOWN":"pam","HOME":"/home/tinman","LANG":"en_US.UTF-8","_JAVA_AWT_WM_NONREPARENTING":"1","XDG_CURRENT_DESKTOP":"Hyprland","MEMORY_PRESSURE_WATCH":"/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/wayland-wm@hyprland.desktop.service/memory.pressure","STARSHIP_SHELL":"bash","WAYLAND_DISPLAY":"wayland-1","__MISE_DIFF":"eAFrXpyfk9KwOC+1vHGll2OYY7yHv6/rTWP9jPzcVP2SzLzcxDx9vZz85MQc/eKMxKJU/dzM4lT9zLziksScnGL9rMSyRH0jMz0DPYMlBYklGZNumpOhVT8pM494jXn5Kan6RqZ6lnoGII0A6GJHCA","XDG_SEAT_PATH":"/org/freedesktop/DisplayManager/Seat0","INVOCATION_ID":"3d283d1bff884d1c9005e56e260ba258","MANAGERPID":"976","BAT_THEME":"ansi","CHROME_DESKTOP":"Lens.desktop","STARSHIP_SESSION_KEY":"8353109691873928","QT_QPA_PLATFORM":"wayland;xcb","UWSM_WAIT_VARNAMES":"HYPRLAND_INSTANCE_SIGNATURE","__MISE_ORIG_PATH":"/home/tinman/.local/share/omarchy/bin:/home/tinman/.local/share/mise/shims:/home/tinman/.local/share/omarchy/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/home/tinman/.local/bin","XDG_CACHE_HOME":"/home/tinman/.cache","ALACRITTY_SOCKET":"/run/user/1000/Alacritty-wayland-1-845761.sock","SDL_IM_MODULE":"fcitx","XDG_SESSION_CLASS":"user","TERM":"screen-256color-bce","USER":"tinman","SDL_VIDEODRIVER":"wayland,x11","SUDO_EDITOR":"nvim","OZONE_PLATFORM":"wayland","__MISE_SESSION":"eAHqWpOTn5iSmhJfkp+fUzxhHZSXnJ+XlplePPGmqn5Gfm6qfklmXm5inr4eRFw/N7M4VR/C1ivJz81ZA2HHFySWZBRPWJyaV9a40ssxzDHew9/X9aYxqhk5+cmJOfrFGYlFqRCDMvOKSwBLzMkp1s9KLEvUNzLTM9AzWJ6Yk5lYnFrcsKoktSgxPi0zJ7V4wuryxJLkDAhnMpFO24ff8pt6WOVLEkugjispKi0uSU3RhfiweHFKZtEuFC0uqcXZJfkF+nn5JanFa1LzyuLLEoviMxKLMzYkGVsapqaZGiSZGyYbmlqYrc1JLEktLokvLUhJLEk9IsAAB4xzT/W1RgIASGmYWQ","HYPRLAND_INSTANCE_SIGNATURE":"521ece463c4a9d3d128670688a34756805a4328f_1776947409_1250222002","NOTIFY_SOCKET":"/run/user/1000/systemd/notify","DISPLAY":":1","SHLVL":"2","MOZ_ENABLE_WAYLAND":"1","QT_IM_MODULE":"fcitx","XDG_VTNR":"1","XDG_SESSION_ID":"1","MANAGERPIDFDID":"977","XDG_STATE_HOME":"/home/tinman/.local/state","FC_FONTATIONS":"1","XDG_RUNTIME_DIR":"/run/user/1000","MKLROOT":"/opt/intel/oneapi/mkl/latest","DEBUGINFOD_URLS":"https://debuginfod.archlinux.org ","ELECTRON_NO_ATTACH_CONSOLE":"1","JOURNAL_STREAM":"9:17004","MISE_SHELL":"bash","XDG_DATA_DIRS":"/usr/local/share:/usr/share","GDK_BACKEND":"wayland","PATH":"/home/tinman/.local/share/mise/installs/java/26.0.0/bin:/home/tinman/.local/share/mise/installs/node/25.9.0/bin:/home/tinman/.local/share/omarchy/bin:/home/tinman/.local/share/omarchy/bin:/home/tinman/.local/share/mise/shims:/home/tinman/.local/share/omarchy/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/home/tinman/.local/bin:/home/tinman/.local/bin","GDK_SCALE":"2","ALACRITTY_LOG":"/tmp/Alacritty-845761.log","DBUS_SESSION_BUS_ADDRESS":"unix:path=/run/user/1000/bus","MAIL":"/var/spool/mail/tinman","GUM_CONFIRM_UNSELECTED_FOREGROUND":"7","UWSM_FINALIZE_VARNAMES":"HYPRLAND_INSTANCE_SIGNATURE HYPRLAND_CMD HYPRCURSOR_THEME HYPRCURSOR_SIZE XCURSOR_SIZE XCURSOR_THEME","GUM_CONFIRM_UNSELECTED_BACKGROUND":"8","ALACRITTY_WINDOW_ID":"94147837797984","GUM_CONFIRM_SELECTED_FOREGROUND":"0","HYPRCURSOR_SIZE":"24","_":"/usr/share/lens/lens-desktop"}c02d817fc750490d98a614f8189384f6\n\x1B]3008;end=5bf76f5c-df81-456e-b928-08b7bca7799a;exit=success\x1B\\\x1B]3008;start=a996fa00-c188-4eee-a37b-450133e159eb;machineid=7dd046ec2b534f99935f32f09024c84c;user=tinman;hostname=boolean;bootid=542d17de-1d58-4a96-915a-1a4f5fa87b27;pid=00000000000001138997;type=shell;cwd=/home/tinman/Desktop/notes\x1B\\\x1B_tinman@boolean:~/Desktop/notes\x1B\\' }
+2026-04-26T16:10:31.375Z info: 	[SHELL-SYNC]: Synced shell env at 2026-04-26T16:10:31.374Z
+2026-04-26T16:10:31.375Z debug: 	[SHELL-SYNC]: updated env { L: -1, D: [], W: null, X: Set(0) {}, q: 0, '$': 0, U: 0, G: 0, Ot: ji { cause: null }, tt: 'ComputedValue', At: undefined, bt: 0, derivation: [Function (anonymous)], kt: undefined, Mt: 0, Vt: undefined, Et: [Function: default], Nt: undefined, Rt: false, onBOL: undefined, onBUOL: undefined }
+2026-04-26T16:10:31.376Z info: 	[RUN-MANY-PERFORMANCE-LOGGING]: Running runnables for "on-load-of-application" took 286.89 ms.
+
+Individual runnables took:
+- environment-variables-main:setup-shell                                    	281.8 ms 
+- lens-core-main:show-loading                                               	143.59 ms
+- token-refresher:start-token-refresher-on-load                             	87.32 ms 
+- lens-id:initialize-lens-cloud-status-store-runnable                       	84.03 ms 
+- lens-core-main:setup-deep-linking                                         	52.22 ms 
+- lens-core-main:start-tray                                                 	51.48 ms 
+- telemetry-for-cluster-connect-feature:start-tracking-cluster-connections  	50.14 ms 
+- lens-id:initialize-auth-token-store-runnable                              	28.81 ms 
+- lens-core-main:setup-main-window-visibility-after-activation              	25.12 ms 
+- token-refresher:start-for-force-token-refresh-startable-stoppable         	24.08 ms 
+- token-refresher:start-for-lens-cloud-status-update-startable-stoppable    	23.99 ms 
+- lens-cluster-status:start-for-update-lens-cloud-status-startable-stoppable	23.26 ms 
+- local-storage-feature:write-changed-local-storage                         	17.44 ms 
+- lens-core-main:start-reactive-tray-menu-icon                              	3.58 ms  
+- lens-core-main:setup-developer-tools-in-development-environment           	3.54 ms  
+- lens-core-main:start-reactive-tray-menu-items                             	3.46 ms  
+- lens-license:setup-lens-license                                           	2.68 ms  
+- application-menu-main:start-application-menu                              	0.54 ms  
+- lens-core-main:start-watching-if-update-should-happen-on-quit             	0.38 ms  
+- electron-main:start-syncing-theme-from-operating-system                   	0.31 ms  
+- electron-main:setup-quit-on-power-shutdown                                	0.25 ms  
+- theme-main-feature:setup-system-theme-type-updater-emitter                	0.25 ms  
+- user-preferences-main-feature:setup-sync-open-at-login-with-os            	0.17 ms  
+- lens-core-main:setup-intercept-unhandled-exceptions                       	0.03 ms  
+2026-04-26T16:10:31.412Z info: 	[LENS-CLI-MAIN]: [CLI] Registered command undefined teamwork
+2026-04-26T16:10:31.413Z info: 	[LENS-CLI-MAIN]: [CLI] Registered command undefined get-eks-token <cluster-name> <region> <profile>
+2026-04-26T16:10:31.413Z info: 	[LENS-CLI-MAIN]: [CLI] Registered command undefined get-aks-token <cluster-name> <resource-group> <subscription-id> <tenant-id>
+2026-04-26T16:10:31.413Z info: 	[LENS-CLI-MAIN]: [CLI] Registered command clusters connect <name>
+2026-04-26T16:10:31.413Z info: 	[LENS-CLI-MAIN]: [CLI] Registered command clusters ls
+2026-04-26T16:10:31.413Z info: 	[LENS-CLI-MAIN]: [CLI] Registered command undefined clusters
+2026-04-26T16:10:31.416Z info: 	[LENS-CLI-MAIN]: [CLI] Registered command teamwork get-exec-credential <spaceName> <clusterId>
+2026-04-26T16:10:31.416Z info: 	[LENS-CLI-MAIN]: [CLI] Registered command clusters disconnect <name>
+2026-04-26T16:10:31.416Z info: 	[LENS-CLI-MAIN]: [CLI] Registered command clusters show <name>
+2026-04-26T16:10:31.423Z info: 	[LENS-CORE-MAIN]: [LENS-PROXY]: Waiting for proxy initialization barrier…
+2026-04-26T16:10:31.423Z info: 	[ELECTRON-WINDOW]: Loading content for window "first-application-window" from url: https://lens.app:41501...
+2026-04-26T16:10:31.433Z info: 	[LENS-CORE-MAIN]: [LENS-PROXY]: Proxy initialization barrier resolved
+2026-04-26T16:10:31.433Z info: 	[KUBE-CONFIG-SYNC-MANAGER]: starting requested syncs
+2026-04-26T16:10:31.433Z info: 	[RUN-MANY-PERFORMANCE-LOGGING]: Running runnables for "after-window-is-opened" took 14.11 ms.
+
+Individual runnables took:
+- lens-core-main:show-dock-for-first-opened-window	0.02 ms
+2026-04-26T16:10:31.443Z debug: 	[CLOUD-SYNC-REPORTER]: [CLOUD-PROVIDER-SYNC] has cloud provider clis: 
+2026-04-26T16:10:31.444Z info: 	[KUBE-CONFIG-SYNC-MANAGER]: starting sync of file/folder { filePath: '/home/tinman/.config/Lens/kubeconfigs' }
+2026-04-26T16:10:31.445Z debug: 	[KUBE-CONFIG-SYNC-MANAGER]: 1 files/folders watched { files: [ '/home/tinman/.config/Lens/kubeconfigs' ] }
+2026-04-26T16:10:31.445Z info: 	[KUBE-CONFIG-SYNC-MANAGER]: starting sync of file/folder { filePath: '/home/tinman/.kube' }
+2026-04-26T16:10:31.445Z debug: 	[KUBE-CONFIG-SYNC-MANAGER]: 2 files/folders watched { files: [ '/home/tinman/.config/Lens/kubeconfigs', '/home/tinman/.kube' ] }
+2026-04-26T16:10:31.453Z warn: 	[KUBE-CONFIG-SYNC-MANAGER]: failed to start watching changes: Error: ENOENT: no such file or directory, stat '/home/tinman/.kube'
+2026-04-26T16:10:31.511Z error: 	[TOKEN-REFRESHER]: Unknown error .isAuthenticated() returns false
+2026-04-26T16:10:31.599Z info: 	[ELECTRON-WINDOW]: Window "first-application-window" loaded
+2026-04-26T16:10:31.741Z error: 	[TOKEN-REFRESHER]: Unknown error .isAuthenticated() returns false
+2026-04-26T16:10:32.171Z error: 	[TOKEN-REFRESHER]: Unknown error .isAuthenticated() returns false
+2026-04-26T16:10:33.007Z error: 	[TOKEN-REFRESHER]: Unknown error .isAuthenticated() returns false
+2026-04-26T16:10:34.640Z error: 	[TOKEN-REFRESHER]: Unknown error .isAuthenticated() returns false
+2026-04-26T16:10:37.874Z error: 	[TOKEN-REFRESHER]: Unknown error .isAuthenticated() returns false
+2026-04-26T16:10:39.685Z info: 	[ELECTRON-WINDOW]: webContents for "splash" has been destroyed
+2026-04-26T16:10:41.436Z info: 	[RUN-MANY-PERFORMANCE-LOGGING]: Running runnables for "after-application-is-loaded-injection-token" took 10059.46 ms.
+
+Individual runnables took:
+- lens-core-main:show-initial-window                                 	10023.85 ms
+- lens-core-main:cleanup-legacy-local-storage-files                  	53.07 ms   
+- kube-config-sync-manager:start-for-kube-config-sync-manager        	33.59 ms   
+- lens-cli-main:lens-cli-initialize-server                           	31.68 ms   
+- cloud-sync-reporter:report-cloud-clis                              	30.04 ms   
+- telemetry-feature:start-for-daily-events                           	22.51 ms   
+- lens-core-main:start-checking-for-updates                          	21.45 ms   
+- telemetry-main-feature:identify-segment                            	20.37 ms   
+- entity-source-lens-spaces:register-cmd-get-exec-credential         	19.57 ms   
+- telemetry-for-aws-eks:start-tracking-aws-clusters                  	19.41 ms   
+- telemetry-for-aws-eks:start-tracking-aws-profiles                  	19.34 ms   
+- entity-source-lens-spaces:register-cmd-teamwork                    	18.61 ms   
+- aws-eks-cli-commands:get-eks-token-registration                    	18.33 ms   
+- cluster-cli-commands-register-main:cmd-register-cluster-disconnect 	18.29 ms   
+- azure-aks-cli-commands:get-aks-token-registration                  	18.18 ms   
+- cluster-cli-commands-register-main:cmd-register-cluster-show       	18.05 ms   
+- cluster-cli-commands-register-main:cmd-register-cluster-connect    	18.01 ms   
+- cluster-cli-commands-register-main:cmd-register-cluster-list       	17.71 ms   
+- cluster-cli-commands-register-main:cmd-register-clusters           	17.47 ms   
+- telemetry-main-feature:license-change-telemetry                    	5.88 ms    
+- lens-core-main:emit-current-version-to-analytics                   	5.88 ms    
+- lens-core-main:emit-service-start-to-event-bus                     	5.83 ms    
+- lens-cli-main:cli-register-win32-path                              	3.72 ms    
+- application:start-listening-for-anytime-after-application-is-loaded	0.14 ms    
+- mcp-server-main:register-mcp-server-command                        	0.13 ms    
+- lens-id:setup-running-of-on-authenticated-callbacks                	0.1 ms     
+- cluster-connect-proxy-feature:initialize-cluster-proxy             	0.1 ms     
+- profiling                                                          	0.01 ms    
+2026-04-26T16:10:43.870Z info: 	[ELECTRON-WINDOW]: webContents for "first-application-window" has been destroyed
+2026-04-26T16:10:44.357Z error: 	[TOKEN-REFRESHER]: Unknown error .isAuthenticated() returns false

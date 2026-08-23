@@ -1,0 +1,8 @@
+profile laptop {
+    output eDP-1 enable mode 1920x1200@60Hz scale 1.5
+}
+
+profile interview {
+    output eDP-1 enable mode 1920x1200@60Hz scale 1.5
+    output * enable
+}

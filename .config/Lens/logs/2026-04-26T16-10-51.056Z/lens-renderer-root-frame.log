@@ -1,0 +1,102 @@
+2026-04-26T16:11:50.591Z info: 	[LOCAL-STORAGE]: initialized
+2026-04-26T16:11:50.592Z info: 	[RUN-MANY-PERFORMANCE-LOGGING]: Running runnables for "before-application-is-loading-injection-token" took 113.2 ms.
+
+Individual runnables took:
+- cluster-common:storage-initialization                    	109.8 ms
+- local-storage-feature:run-initialization-of-local-storage	109.5 ms
+- user-preferences:storage-initialization                  	107.2 ms
+- messaging:start-listening-of-channels                    	0.7 ms  
+- chart-plugins:register-annotation-injectable             	0.1 ms  
+- chart-plugins:register-highest-max-injectable            	0.1 ms  
+- chart-plugins:register-zoom-plugin-injectable            	0 ms    
+2026-04-26T16:11:50.641Z info: 	[RUN-MANY-PERFORMANCE-LOGGING]: Running runnables for "before-frame-starts-first" took 40.2 ms.
+
+Individual runnables took:
+- lens-core-renderer:preload-terminal-fonts             	19.1 ms
+- internal-proxy-renderer:setup-lens-proxy-certificate  	17 ms  
+- network-renderer:setup-window-online                  	0.1 ms 
+- lens-core-renderer:configure-mobx                     	0 ms   
+- network-renderer:setup-window-offline                 	0 ms   
+- token-refresher-for-renderer:on-focus-gain-token-setup	0 ms   
+2026-04-26T16:11:50.710Z info: 	[RUN-MANY-PERFORMANCE-LOGGING]: Running runnables for "before-frame-starts-second" took 26.5 ms.
+
+Individual runnables took:
+- theme-renderer-feature:initialize-system-theme-type     	25.6 ms
+- lens-core-renderer:setup-cluster-state-sync             	15.3 ms
+- lens-core-renderer:setup-system-ca                      	14.4 ms
+- lens-core-renderer:provide-initial-values-for-sync-boxes	14.2 ms
+- lens-core-renderer:load-monaco-themes                   	10 ms  
+- lens-core-renderer:bind-protocol-add-route-handlers     	6.5 ms 
+- lens-core-renderer:setup-root-mac-classname             	0.1 ms 
+2026-04-26T16:11:50.733Z info: 	[RUN-MANY-PERFORMANCE-LOGGING]: Running runnables for "on-load-of-application" took 139.6 ms.
+
+Individual runnables took:
+- ai-provider-instances:migrate-ai-provider-instances-on-application-start                       	132.3 ms
+- pod-logs-feature:migrate-all-pod-logs-tab-data-migration-on-application-start                  	111.7 ms
+- lens-core-renderer:start-frame                                                                 	67.4 ms 
+- lens-id-auth:clear-invalid-tokens-on-load                                                      	65.2 ms 
+- main-view-feature:initialize-running-on-selected-tab-change                                    	63.6 ms 
+- main-view-feature:start-for-start-updating-on-selected-tab-change-handlers                     	63.5 ms 
+- upgrade-chart:migrate-all-upgrade-chart-tab-data-migration-on-application-start                	62.8 ms 
+- create-resource-tab-feature:migrate-all-create-resource-tab-data-migration-on-application-start	62.3 ms 
+- terminal-dock-tab:migrate-all-terminal-dock-tab-data-migration-on-application-start            	62.2 ms 
+- edit-resource-tab-feature:migrate-all-edit-resource-tab-data-migration-on-application-start    	61.8 ms 
+- install-helm-chart-tab-feature:migrate-all-install-helm-tab-data-migration-on-application-start	61.7 ms 
+- lens-id:initialize-lens-cloud-status-store-runnable                                            	54.4 ms 
+- cluster-manager-renderer:start-emitting-telemetry-on-load                                      	33.5 ms 
+- main-view-feature:remove-corrupted-tabs-on-startup                                             	29.9 ms 
+- preferences:start-for-active-page-id-telemetry-emitter                                         	29.7 ms 
+- kubernetes-resources:migrate-legacy-local-storage-data-to-persisted-state                      	29 ms   
+- local-storage-feature:write-changed-local-storage                                              	25.9 ms 
+- dynamic-features:register-already-installed-extensions-on-load-of-application                  	25.7 ms 
+- lens-id:initialize-auth-token-store-runnable                                                   	25.6 ms 
+2026-04-26T16:11:50.891Z error: 	[TOKEN-REFRESHER-FOR-RENDERER]: Failed to refresh token Refresh token missing.
+2026-04-26T16:12:02.917Z info: 	[LENS-ID-AUTH]: Setting authorization url: https://app.k8slens.dev/auth/realms/lensCloud/protocol/openid-connect/auth?client_id=lens-extension&scope=openid+offline_access&response_type=code&redirect_uri=http%3A%2F%2Flocalhost%3A38403%2Flogin&state=0kqSo-_r90BWlaub9k5Xx4QGJ7MuUPS5VTpsxMseQ5c&response_mode=query&machine_id=6d6c1132d5f0aedf3d8e8572726cda83b534d6981bc4443a675cc7025e43770b
+2026-04-26T16:12:10.738Z warn: 	[RUN-MANY-OF-SLOW-RUNNABLES]: Slow runnable encountered: "initial-navigator-expansion:expand-initial-navigator-folders-on-startup" (after-application-is-loaded-injection-token)
+2026-04-26T16:12:44.544Z info: 	[RUN-MANY-PERFORMANCE-LOGGING]: Running runnables for "after-application-is-loaded-injection-token" took 53810.8 ms.
+
+Individual runnables took:
+- initial-navigator-expansion:expand-initial-navigator-folders-on-startup          	53805.9 ms
+- entity-aggregator-renderer:migration-for-entity-aggregator-timing                	5306.3 ms 
+- survey-renderer-feature:start-for-identify-user-on-access-token-change           	313 ms    
+- performance-monitoring-renderer-feature:start-for-renderer-performance-monitoring	303.5 ms  
+- demo-cluster-feature:start-for-ensure-demo-cluster-access-after-startup          	289.7 ms  
+- release-notes-renderer:show-release-notes-on-startup                             	202.4 ms  
+- telemetry-use-cases:start-for-general-app-data-reporter                          	165.6 ms  
+- migration-recovery-notification:show-migration-recovery-notification             	163.5 ms  
+- welcome-for-renderer:show-welcome-page-on-startup                                	8.1 ms    
+- lens-id-auth:start-for-close-tabs-on-unregister                                  	7.9 ms    
+- telemetry-feature:start-for-daily-events                                         	7.2 ms    
+- react-application:start-for-render-application-when-application-is-ready         	6.6 ms    
+- main-view-feature:start-for-select-tab-first-visible-tab-when-tabs-change        	6.4 ms    
+- lens-core-renderer:start-for-watch-for-local-clusters                            	5.2 ms    
+- kube-applications:start-for-send-applications-telemetry-startable-stoppable      	5.1 ms    
+- telemetry-use-cases:after-app-load-check-arm-64-translation                      	2.6 ms    
+- lens-id:setup-running-of-on-authenticated-callbacks                              	0.2 ms    
+- application:start-listening-for-anytime-after-application-is-loaded              	0.1 ms    
+- chart-plugins:register-moment-adapter-injectable                                 	0.1 ms    
+- lens-spaces-renderer:check-refresh-token-validity                                	0.1 ms    
+- application-electron-renderer-feature:closing-of-application                     	0 ms      
+- debug-state-changes                                                              	0 ms      
+2026-04-26T17:01:14.880Z info: 	[RUN-MANY-PERFORMANCE-LOGGING]: Running runnables for "on-closing-of-application-injection-token" took 19.7 ms.
+
+Individual runnables took:
+- with-auto-dispose:dispose-on-close-of-application                               	16.7 ms
+- react-application:stop-for-render-application-when-application-is-ready         	13.5 ms
+- main-view-feature:stop-for-start-updating-on-selected-tab-change-handlers       	13.3 ms
+- fs-feature:automatic-dispose-of-watchers-on-closing-of-application              	13.2 ms
+- telemetry-feature:stop-for-daily-events                                         	13.2 ms
+- main-view-feature:stop-for-select-tab-first-visible-tab-when-tabs-change        	13.2 ms
+- local-storage-feature:stop-writing-changed-local-storage                        	13.2 ms
+- legacy-api-manager:cleanup-api-manager-auto-run-on-close                        	6.5 ms 
+- preferences:stop-for-active-page-id-telemetry-emitter                           	6.4 ms 
+- lens-core-renderer:stop-for-watch-for-local-clusters                            	6.3 ms 
+- telemetry-use-cases:stop-for-general-app-data-reporter                          	6.3 ms 
+- lens-id-auth:stop-for-close-tabs-on-unregister                                  	6.2 ms 
+- demo-cluster-feature:stop-for-ensure-demo-cluster-access-after-startup          	6.2 ms 
+- kube-applications:stop-for-send-applications-telemetry-startable-stoppable      	6.2 ms 
+- survey-renderer-feature:stop-for-identify-user-on-access-token-change           	6.2 ms 
+- performance-monitoring-renderer-feature:stop-for-renderer-performance-monitoring	6.2 ms 
+- messaging:stop-listening-of-channels                                            	0.1 ms 
+- migrations:abort-on-quit-of-application                                         	0.1 ms 
+- kube-object-store-feature:cleanup-events-updating-on-close                      	0.1 ms 

@@ -1,0 +1,1053 @@
+<project version="4">
+  <component name="BookmarksManager">
+    <option name="groups">
+      <GroupState>
+        <option name="name" value="Hexa-battle" />
+      </GroupState>
+    </option>
+  </component>
+  <component name="FileEditorManager">
+    <leaf ideFingerprint="1icmdxw8ewqcv" SIDE_TABS_SIZE_LIMIT_KEY="-1">
+      <file>
+        <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/Hexa_Battle.kt" file-id="43498" managing-fs="1775680417090">
+          <provider editor-type-id="android-source-code" selected="true">
+            <state>
+              <editor-state relative-caret-position="80">
+                <caret line="26" column="42" selection-start-line="26" selection-start-column="42" selection-end-line="26" selection-end-column="42" />
+              </editor-state>
+            </state>
+          </provider>
+        </entry>
+        <tab>{&quot;tabTitle&quot;:&quot;Hexa_Battle.kt&quot;,&quot;foregroundColor&quot;:-3025959,&quot;textAttributes&quot;:{&quot;name&quot;:&quot;a&quot;},&quot;icon&quot;:[10,57,99,111,109,46,105,110,116,101,108,108,105,106,46,117,105,46,105,99,111,110,115,46,82,97,115,116,101,114,105,122,101,100,73,109,97,103,101,68,97,116,97,76,111,97,100,101,114,68,101,115,99,114,105,112,116,111,114,18,-122,1,10,47,111,114,103,47,106,101,116,98,114,97,105,110,115,47,107,111,116,108,105,110,47,105,100,101,97,47,105,99,111,110,115,47,99,108,97,115,115,75,111,116,108,105,110,46,115,118,103,18,53,111,114,103,47,106,101,116,98,114,97,105,110,115,47,107,111,116,108,105,110,47,105,100,101,97,47,105,99,111,110,115,47,101,120,112,117,105,47,99,108,97,115,115,75,111,116,108,105,110,46,115,118,103,26,20,111,114,103,46,106,101,116,98,114,97,105,110,115,46,107,111,116,108,105,110,40,-16,-50,-72,-55,2,48,0]}</tab>
+      </file>
+      <file>
+        <entry file="file://$PROJECT_DIR$/android/build.gradle" file-id="41469" managing-fs="1775680417090">
+          <provider editor-type-id="text-editor" selected="true">
+            <state relative-caret-position="560">
+              <caret line="35" column="20" selection-start-line="35" selection-start-column="20" selection-end-line="35" selection-end-column="20" />
+            </state>
+          </provider>
+        </entry>
+        <tab>{&quot;tabTitle&quot;:&quot;build.gradle (:android)&quot;,&quot;foregroundColor&quot;:-3025959,&quot;textAttributes&quot;:{&quot;name&quot;:&quot;a&quot;},&quot;icon&quot;:[10,57,99,111,109,46,105,110,116,101,108,108,105,106,46,117,105,46,105,99,111,110,115,46,82,97,115,116,101,114,105,122,101,100,73,109,97,103,101,68,97,116,97,76,111,97,100,101,114,68,101,115,99,114,105,112,116,111,114,18,80,10,20,105,99,111,110,115,47,103,114,97,100,108,101,70,105,108,101,46,115,118,103,18,22,105,99,111,110,115,47,101,120,112,117,105,47,103,114,97,100,108,101,46,115,118,103,26,19,99,111,109,46,105,110,116,101,108,108,105,106,46,103,114,97,100,108,101,40,-103,-118,-46,-60,-2,-1,-1,-1,-1,1,48,0]}</tab>
+      </file>
+      <file>
+        <entry file="file://$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.properties" file-id="642" managing-fs="1775680417090">
+          <provider editor-type-id="text-editor" selected="true">
+            <state relative-caret-position="32">
+              <caret line="2" column="71" selection-start-line="2" selection-start-column="71" selection-end-line="2" selection-end-column="71" />
+            </state>
+          </provider>
+        </entry>
+        <tab>{&quot;tabTitle&quot;:&quot;gradle-wrapper.properties&quot;,&quot;foregroundColor&quot;:-3025959,&quot;textAttributes&quot;:{&quot;name&quot;:&quot;a&quot;},&quot;icon&quot;:[10,57,99,111,109,46,105,110,116,101,108,108,105,106,46,117,105,46,105,99,111,110,115,46,82,97,115,116,101,114,105,122,101,100,73,109,97,103,101,68,97,116,97,76,111,97,100,101,114,68,101,115,99,114,105,112,116,111,114,18,85,10,24,102,105,108,101,84,121,112,101,115,47,112,114,111,112,101,114,116,105,101,115,46,115,118,103,18,30,101,120,112,117,105,47,102,105,108,101,84,121,112,101,115,47,112,114,111,112,101,114,116,105,101,115,46,115,118,103,26,12,99,111,109,46,105,110,116,101,108,108,105,106,40,-9,-117,-107,-50,-8,-1,-1,-1,-1,1,48,0]}</tab>
+      </file>
+      <file>
+        <entry file="file://$PROJECT_DIR$/build.gradle" file-id="1094" managing-fs="1775680417090">
+          <provider editor-type-id="text-editor" selected="true">
+            <state relative-caret-position="144">
+              <caret line="9" column="51" selection-start-line="9" selection-start-column="51" selection-end-line="9" selection-end-column="51" />
+            </state>
+          </provider>
+        </entry>
+        <tab>{&quot;tabTitle&quot;:&quot;build.gradle (Hexa-battle)&quot;,&quot;foregroundColor&quot;:-3025959,&quot;textAttributes&quot;:{&quot;name&quot;:&quot;a&quot;},&quot;icon&quot;:[10,57,99,111,109,46,105,110,116,101,108,108,105,106,46,117,105,46,105,99,111,110,115,46,82,97,115,116,101,114,105,122,101,100,73,109,97,103,101,68,97,116,97,76,111,97,100,101,114,68,101,115,99,114,105,112,116,111,114,18,80,10,20,105,99,111,110,115,47,103,114,97,100,108,101,70,105,108,101,46,115,118,103,18,22,105,99,111,110,115,47,101,120,112,117,105,47,103,114,97,100,108,101,46,115,118,103,26,19,99,111,109,46,105,110,116,101,108,108,105,106,46,103,114,97,100,108,101,40,-103,-118,-46,-60,-2,-1,-1,-1,-1,1,48,0]}</tab>
+      </file>
+      <file>
+        <entry file="file://$PROJECT_DIR$/local.properties" file-id="1095" managing-fs="1775680417090">
+          <provider editor-type-id="text-editor" selected="true">
+            <state relative-caret-position="32">
+              <caret line="2" selection-start-line="2" selection-end-line="2" />
+            </state>
+          </provider>
+        </entry>
+        <tab>{&quot;tabTitle&quot;:&quot;local.properties&quot;,&quot;foregroundColor&quot;:-2712981,&quot;textAttributes&quot;:{&quot;name&quot;:&quot;a&quot;,&quot;children&quot;:[{&quot;name&quot;:&quot;option&quot;,&quot;attributes&quot;:{&quot;name&quot;:&quot;FOREGROUND&quot;,&quot;value&quot;:&quot;d69a6b&quot;}}]},&quot;icon&quot;:[10,57,99,111,109,46,105,110,116,101,108,108,105,106,46,117,105,46,105,99,111,110,115,46,82,97,115,116,101,114,105,122,101,100,73,109,97,103,101,68,97,116,97,76,111,97,100,101,114,68,101,115,99,114,105,112,116,111,114,18,85,10,24,102,105,108,101,84,121,112,101,115,47,112,114,111,112,101,114,116,105,101,115,46,115,118,103,18,30,101,120,112,117,105,47,102,105,108,101,84,121,112,101,115,47,112,114,111,112,101,114,116,105,101,115,46,115,118,103,26,12,99,111,109,46,105,110,116,101,108,108,105,106,40,-9,-117,-107,-50,-8,-1,-1,-1,-1,1,48,0]}</tab>
+      </file>
+      <file current-in-tab="true">
+        <entry file="file://$PROJECT_DIR$/lwjgl3/src/main/kotlin/com/tdt4240/group3/lwjgl3/Lwjgl3Launcher.kt" file-id="65778" managing-fs="1775680417090">
+          <provider editor-type-id="android-source-code" selected="true">
+            <state>
+              <editor-state>
+                <caret column="31" selection-start-column="31" selection-end-column="31" />
+              </editor-state>
+            </state>
+          </provider>
+        </entry>
+        <tab>{&quot;tabTitle&quot;:&quot;Lwjgl3Launcher.kt&quot;,&quot;foregroundColor&quot;:-3025959,&quot;textAttributes&quot;:{&quot;name&quot;:&quot;a&quot;},&quot;icon&quot;:[10,57,99,111,109,46,105,110,116,101,108,108,105,106,46,117,105,46,105,99,111,110,115,46,82,97,115,116,101,114,105,122,101,100,73,109,97,103,101,68,97,116,97,76,111,97,100,101,114,68,101,115,99,114,105,112,116,111,114,18,-122,1,10,47,111,114,103,47,106,101,116,98,114,97,105,110,115,47,107,111,116,108,105,110,47,105,100,101,97,47,105,99,111,110,115,47,107,111,116,108,105,110,95,102,105,108,101,46,115,118,103,18,48,111,114,103,47,106,101,116,98,114,97,105,110,115,47,107,111,116,108,105,110,47,105,100,101,97,47,105,99,111,110,115,47,101,120,112,117,105,47,107,111,116,108,105,110,46,115,118,103,26,20,111,114,103,46,106,101,116,98,114,97,105,110,115,46,107,111,116,108,105,110,40,-98,-111,-47,-25,-8,-1,-1,-1,-1,1,48,0]}</tab>
+      </file>
+      <file>
+        <entry file="file://$PROJECT_DIR$/android/src/main/kotlin/com/tdt4240/group3/android/AndroidLauncher.kt" file-id="66501" managing-fs="1775680417090">
+          <provider editor-type-id="android-source-code" selected="true">
+            <state>
+              <editor-state>
+                <caret column="34" selection-start-column="34" selection-end-column="34" />
+              </editor-state>
+            </state>
+          </provider>
+        </entry>
+        <tab>{&quot;tabTitle&quot;:&quot;AndroidLauncher.kt&quot;,&quot;foregroundColor&quot;:-3025959,&quot;textAttributes&quot;:{&quot;name&quot;:&quot;a&quot;},&quot;icon&quot;:[10,57,99,111,109,46,105,110,116,101,108,108,105,106,46,117,105,46,105,99,111,110,115,46,82,97,115,116,101,114,105,122,101,100,73,109,97,103,101,68,97,116,97,76,111,97,100,101,114,68,101,115,99,114,105,112,116,111,114,18,-122,1,10,47,111,114,103,47,106,101,116,98,114,97,105,110,115,47,107,111,116,108,105,110,47,105,100,101,97,47,105,99,111,110,115,47,99,108,97,115,115,75,111,116,108,105,110,46,115,118,103,18,53,111,114,103,47,106,101,116,98,114,97,105,110,115,47,107,111,116,108,105,110,47,105,100,101,97,47,105,99,111,110,115,47,101,120,112,117,105,47,99,108,97,115,115,75,111,116,108,105,110,46,115,118,103,26,20,111,114,103,46,106,101,116,98,114,97,105,110,115,46,107,111,116,108,105,110,40,-16,-50,-72,-55,2,48,0]}</tab>
+      </file>
+    </leaf>
+  </component>
+  <component name="FileTypeUsageLocalSummary"><![CDATA[{
+  "data": {
+    "PLAIN_TEXT": {
+      "usageCount": 19,
+      "lastUsed": 1776345103546
+    },
+    "AUTO_DETECTED": {
+      "usageCount": 1,
+      "lastUsed": 1775681391069
+    },
+    "Gradle": {
+      "usageCount": 37,
+      "lastUsed": 1776851587794
+    },
+    "Kotlin": {
+      "usageCount": 341,
+      "lastUsed": 1776851588363
+    },
+    "Properties": {
+      "usageCount": 27,
+      "lastUsed": 1776851587775
+    },
+    "DIFF": {
+      "usageCount": 9,
+      "lastUsed": 1776718564634
+    },
+    "UNKNOWN": {
+      "usageCount": 2,
+      "lastUsed": 1776280636061
+    },
+    "XML": {
+      "usageCount": 1,
+      "lastUsed": 1776342147265
+    }
+  }
+}]]></component>
+  <component name="FindInProjectRecents">
+    <findStrings>
+      <find>hexcomponent</find>
+      <find>pauseb</find>
+      <find>onturn</find>
+      <find>Color</find>
+      <find>1f</find>
+      <find>movesLeft</find>
+      <find>onturnen</find>
+      <find>onturnend</find>
+      <find>default</find>
+      <find />
+      <find>selectedtroop.remove</find>
+      <find>engine.getentities</find>
+    </findStrings>
+    <replaceStrings>
+      <replace />
+    </replaceStrings>
+  </component>
+  <component name="GitBranchesPopupTreeState">
+    <expand>
+      <path>
+        <item name="TreeRoot" type="c693935c:GitBranchesTreeModel$TreeRoot" />
+        <item name="RECENT" type="98a275ee:GitBranchType$RECENT" />
+      </path>
+      <path>
+        <item name="TreeRoot" type="c693935c:GitBranchesTreeModel$TreeRoot" />
+        <item name="REMOTE" type="522ab5b6:GitBranchType$REMOTE" />
+      </path>
+      <path>
+        <item name="TreeRoot" type="c693935c:GitBranchesTreeModel$TreeRoot" />
+        <item name="REMOTE" type="522ab5b6:GitBranchType$REMOTE" />
+        <item name="REMOTE/[origin]" type="5fc65cac:GitBranchesTreeModel$BranchesPrefixGroup" />
+      </path>
+    </expand>
+    <select />
+  </component>
+  <component name="GitSEFilterConfiguration">{}</component>
+  <component name="IdeDocumentHistory">{
+  &quot;changedPaths&quot;: [
+    &quot;/home/tinman/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/model/components/HexComponent.kt&quot;,
+    &quot;/home/tinman/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/model/entities/EntityFactory.kt&quot;,
+    &quot;/home/tinman/Desktop/Progark/Hexa-battle/core/src/test/kotlin/com/tdt4240/group3/model/entities/EntityFactoryTest.kt&quot;,
+    &quot;/home/tinman/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/model/components/PositionComponent.kt&quot;,
+    &quot;/home/tinman/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/states/playstate/EnemyTurnState.kt&quot;,
+    &quot;/home/tinman/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/states/playstate/PlayerTurnState.kt&quot;,
+    &quot;/home/tinman/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/controller/PauseController.kt&quot;,
+    &quot;/home/tinman/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/model/components/TeamComponent.kt&quot;,
+    &quot;/home/tinman/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/controller/TroopCreationController.kt&quot;,
+    &quot;/home/tinman/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/view/View.kt&quot;,
+    &quot;/home/tinman/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/screens/PlayScreen.kt&quot;,
+    &quot;/home/tinman/Desktop/Progark/Hexa-battle/android/build.gradle&quot;,
+    &quot;/home/tinman/Desktop/Progark/Hexa-battle/android/AndroidManifest.xml&quot;,
+    &quot;/home/tinman/Desktop/Progark/Hexa-battle/gradle/wrapper/gradle-wrapper.properties&quot;,
+    &quot;/home/tinman/Desktop/Progark/Hexa-battle/build.gradle&quot;,
+    &quot;/home/tinman/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/view/screens/MenuScreen.kt&quot;,
+    &quot;/home/tinman/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/Hexa_Battle.kt&quot;,
+    &quot;/home/tinman/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/model/components/GameStateComponent.kt&quot;,
+    &quot;/home/tinman/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/view/screens/PlayScreen.kt&quot;,
+    &quot;/home/tinman/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/model/systems/SelectionSystem.kt&quot;,
+    &quot;/home/tinman/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/model/systems/TurnSystem.kt&quot;,
+    &quot;/home/tinman/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/controller/TurnController.kt&quot;,
+    &quot;/home/tinman/Desktop/Progark/Hexa-battle/lwjgl3/src/main/kotlin/com/tdt4240/group3/lwjgl3/Lwjgl3Launcher.kt&quot;
+  ]
+}</component>
+  <component name="IgnoredFileRootStore">
+    <option name="generatedRoots">
+      <set>
+        <option value="$PROJECT_DIR$/.idea" />
+      </set>
+    </option>
+  </component>
+  <component name="LanguageUsageStatistics">
+    <language id="Groovy">
+      <summary usageCount="37" lastUsage="1776851587794" />
+    </language>
+    <language id="Properties">
+      <summary usageCount="27" lastUsage="1776851587775" />
+    </language>
+    <language id="TEXT">
+      <summary usageCount="19" lastUsage="1776345103549" />
+    </language>
+    <language id="XML">
+      <summary usageCount="1" lastUsage="1776342147265" />
+    </language>
+    <language id="kotlin">
+      <summary usageCount="341" lastUsage="1776851588363" />
+    </language>
+  </component>
+  <component name="ProjectRoots">
+    <project-root url="file://$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectView">
+    <navigator currentView="AndroidView" proportions="" version="1" />
+    <panes>
+      <pane id="PackagesPane" />
+      <pane id="ProjectPane" />
+      <pane id="Scope" />
+      <pane id="AndroidView">
+        <subPane>
+          <expand>
+            <path>
+              <item name="Hexa-battle" type="1abcf292:AndroidViewProjectNode" />
+              <item name="android" type="feadf853:AndroidModuleNode" />
+            </path>
+            <path>
+              <item name="Hexa-battle" type="1abcf292:AndroidViewProjectNode" />
+              <item name="android" type="feadf853:AndroidModuleNode" />
+              <item name="kotlin+java" type="edd41e36:AndroidSourceTypeNode" />
+            </path>
+            <path>
+              <item name="Hexa-battle" type="1abcf292:AndroidViewProjectNode" />
+              <item name="android" type="feadf853:AndroidModuleNode" />
+              <item name="kotlin+java" type="edd41e36:AndroidSourceTypeNode" />
+              <item name="dir{file:///home/tinman/Desktop/Progark/Hexa-battle/android/src/main/kotlin/com/tdt4240/group3/android}" type="cbb59c9e:AndroidPsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="Hexa-battle" type="1abcf292:AndroidViewProjectNode" />
+              <item name="core" type="e9137016:NonAndroidModuleNode" />
+            </path>
+            <path>
+              <item name="Hexa-battle" type="1abcf292:AndroidViewProjectNode" />
+              <item name="core" type="e9137016:NonAndroidModuleNode" />
+              <item name="main" type="e9137016:NonAndroidModuleNode" />
+            </path>
+            <path>
+              <item name="Hexa-battle" type="1abcf292:AndroidViewProjectNode" />
+              <item name="core" type="e9137016:NonAndroidModuleNode" />
+              <item name="main" type="e9137016:NonAndroidModuleNode" />
+              <item name="java" type="f7eae187:NonAndroidSourceTypeNode" />
+            </path>
+            <path>
+              <item name="Hexa-battle" type="1abcf292:AndroidViewProjectNode" />
+              <item name="core" type="e9137016:NonAndroidModuleNode" />
+              <item name="main" type="e9137016:NonAndroidModuleNode" />
+              <item name="java" type="f7eae187:NonAndroidSourceTypeNode" />
+              <item name="dir{file:///home/tinman/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3}" type="cbb59c9e:AndroidPsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="Hexa-battle" type="1abcf292:AndroidViewProjectNode" />
+              <item name="lwjgl3" type="e9137016:NonAndroidModuleNode" />
+            </path>
+            <path>
+              <item name="Hexa-battle" type="1abcf292:AndroidViewProjectNode" />
+              <item name="lwjgl3" type="e9137016:NonAndroidModuleNode" />
+              <item name="main" type="e9137016:NonAndroidModuleNode" />
+            </path>
+            <path>
+              <item name="Hexa-battle" type="1abcf292:AndroidViewProjectNode" />
+              <item name="lwjgl3" type="e9137016:NonAndroidModuleNode" />
+              <item name="main" type="e9137016:NonAndroidModuleNode" />
+              <item name="java" type="f7eae187:NonAndroidSourceTypeNode" />
+            </path>
+            <path>
+              <item name="Hexa-battle" type="1abcf292:AndroidViewProjectNode" />
+              <item name="lwjgl3" type="e9137016:NonAndroidModuleNode" />
+              <item name="main" type="e9137016:NonAndroidModuleNode" />
+              <item name="java" type="f7eae187:NonAndroidSourceTypeNode" />
+              <item name="dir{file:///home/tinman/Desktop/Progark/Hexa-battle/lwjgl3/src/main/kotlin/com/tdt4240/group3/lwjgl3}" type="cbb59c9e:AndroidPsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="Hexa-battle" type="1abcf292:AndroidViewProjectNode" />
+              <item name="Gradle Scripts" type="ae0cef3a:AndroidBuildScriptsGroupNode" />
+            </path>
+          </expand>
+          <select />
+          <presentation>
+            <attributes />
+            <data iconPath="expui/toolwindows/project.svg" iconPlugin="com.intellij" isLeaf="false" text="Hexa-battle" />
+            <item name="Hexa-battle" type="1abcf292:AndroidViewProjectNode" />
+            <presentation>
+              <attributes />
+              <data iconPath="studio/icons/shell/filetree/android-module.svg" iconPlugin="org.jetbrains.android" isLeaf="false" text="android" />
+              <item name="android" type="feadf853:AndroidModuleNode" />
+              <presentation>
+                <attributes />
+                <data iconPath="modules/sourceRoot.svg" iconPlugin="com.intellij" isLeaf="false" text="manifests" />
+                <item name="manifests" type="f94875db:AndroidManifestsGroupNode" />
+              </presentation>
+              <presentation>
+                <attributes />
+                <data iconPath="modules/sourceRoot.svg" iconPlugin="com.intellij" isLeaf="false" text="kotlin+java" />
+                <item name="kotlin+java" type="edd41e36:AndroidSourceTypeNode" />
+                <presentation>
+                  <attributes>
+                    <map>
+                      <entry key="filePath" value="$PROJECT_DIR$/android/src/main/kotlin/com/tdt4240/group3/android" />
+                    </map>
+                  </attributes>
+                  <data iconPath="nodes/package.svg" iconPlugin="com.intellij" isLeaf="false" text="com.tdt4240.group3.android" />
+                  <item name="dir{file:///home/tinman/Desktop/Progark/Hexa-battle/android/src/main/kotlin/com/tdt4240/group3/android}" type="cbb59c9e:AndroidPsiDirectoryNode" />
+                  <presentation>
+                    <attributes>
+                      <map>
+                        <entry key="filePath" value="$PROJECT_DIR$/android/src/main/kotlin/com/tdt4240/group3/android/AndroidLauncher.kt" />
+                      </map>
+                    </attributes>
+                    <data iconPath="org/jetbrains/kotlin/idea/icons/expui/kotlin.svg" iconPlugin="org.jetbrains.kotlin" isLeaf="true" text="AndroidLauncher" />
+                    <item name="AndroidLauncher" type="2c5a2ef7:KtClassOrObjectTreeNode" />
+                  </presentation>
+                </presentation>
+              </presentation>
+              <presentation>
+                <attributes />
+                <data iconPath="modules/resourcesRoot.svg" iconPlugin="com.intellij" isLeaf="false" text="assets" />
+                <item name="assets" type="edd41e36:AndroidSourceTypeNode" />
+              </presentation>
+              <presentation>
+                <attributes />
+                <data iconPath="modules/resourcesRoot.svg" iconPlugin="com.intellij" isLeaf="false" text="jniLibs" />
+                <item name="jniLibs" type="edd41e36:AndroidSourceTypeNode" />
+              </presentation>
+              <presentation>
+                <attributes />
+                <data iconPath="modules/resourcesRoot.svg" iconPlugin="com.intellij" isLeaf="false" text="res" />
+                <item name="res" type="d4f16f75:AndroidResFolderNode" />
+              </presentation>
+              <presentation>
+                <attributes />
+                <data iconPath="modules/resourcesRoot.svg" iconPlugin="com.intellij" isLeaf="true" text="res (generated)" />
+                <item name="res (generated)" type="d4f16f75:AndroidResFolderNode" />
+              </presentation>
+            </presentation>
+            <presentation>
+              <attributes />
+              <data iconPath="nodes/Module.svg" iconPlugin="com.intellij" isLeaf="false" text="core" />
+              <item name="core" type="e9137016:NonAndroidModuleNode" />
+              <presentation>
+                <attributes />
+                <data iconPath="nodes/Module.svg" iconPlugin="com.intellij" isLeaf="false" text="main" />
+                <item name="main" type="e9137016:NonAndroidModuleNode" />
+                <presentation>
+                  <attributes />
+                  <data iconPath="modules/sourceRoot.svg" iconPlugin="com.intellij" isLeaf="false" text="java" />
+                  <item name="java" type="f7eae187:NonAndroidSourceTypeNode" />
+                  <presentation>
+                    <attributes>
+                      <map>
+                        <entry key="filePath" value="$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3" />
+                      </map>
+                    </attributes>
+                    <data iconPath="nodes/package.svg" iconPlugin="com.intellij" isLeaf="false" text="com.tdt4240.group3" />
+                    <item name="dir{file:///home/tinman/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3}" type="cbb59c9e:AndroidPsiDirectoryNode" />
+                    <presentation>
+                      <attributes>
+                        <map>
+                          <entry key="filePath" value="$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/config" />
+                        </map>
+                      </attributes>
+                      <data iconPath="nodes/package.svg" iconPlugin="com.intellij" isLeaf="false" text="config" />
+                      <item name="dir{file:///home/tinman/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/config}" type="462c0819:PsiDirectoryNode" />
+                    </presentation>
+                    <presentation>
+                      <attributes>
+                        <map>
+                          <entry key="filePath" value="$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/controller" />
+                        </map>
+                      </attributes>
+                      <data iconPath="nodes/package.svg" iconPlugin="com.intellij" isLeaf="false" text="controller" />
+                      <item name="dir{file:///home/tinman/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/controller}" type="462c0819:PsiDirectoryNode" />
+                    </presentation>
+                    <presentation>
+                      <attributes>
+                        <map>
+                          <entry key="filePath" value="$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/model" />
+                        </map>
+                      </attributes>
+                      <data iconPath="nodes/package.svg" iconPlugin="com.intellij" isLeaf="false" text="model" />
+                      <item name="dir{file:///home/tinman/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/model}" type="462c0819:PsiDirectoryNode" />
+                    </presentation>
+                    <presentation>
+                      <attributes>
+                        <map>
+                          <entry key="filePath" value="$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/network" />
+                        </map>
+                      </attributes>
+                      <data iconPath="nodes/package.svg" iconPlugin="com.intellij" isLeaf="false" text="network" />
+                      <item name="dir{file:///home/tinman/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/network}" type="462c0819:PsiDirectoryNode" />
+                    </presentation>
+                    <presentation>
+                      <attributes>
+                        <map>
+                          <entry key="filePath" value="$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/view" />
+                        </map>
+                      </attributes>
+                      <data iconPath="nodes/package.svg" iconPlugin="com.intellij" isLeaf="false" text="view" />
+                      <item name="dir{file:///home/tinman/Desktop/Progark/Hexa-battle/core/src/main/kotlin/com/tdt4240/group3/view}" type="462c0819:PsiDirectoryNode" />
+                    </presentation>
+                    <presentation>
+                      <attributes>
+                        <map>
+                          <entry key="filePath" value="$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/Hexa_Battle.kt" />
+                        </map>
+                      </attributes>
+                      <data iconPath="org/jetbrains/kotlin/idea/icons/expui/kotlin.svg" iconPlugin="org.jetbrains.kotlin" isLeaf="true" text="Hexa_Battle" />
+                      <item name="Hexa_Battle" type="2c5a2ef7:KtClassOrObjectTreeNode" />
+                    </presentation>
+                  </presentation>
+                </presentation>
+              </presentation>
+              <presentation>
+                <attributes />
+                <data iconPath="nodes/Module.svg" iconPlugin="com.intellij" isLeaf="false" text="test" />
+                <item name="test" type="e9137016:NonAndroidModuleNode" />
+              </presentation>
+            </presentation>
+            <presentation>
+              <attributes />
+              <data iconPath="nodes/Module.svg" iconPlugin="com.intellij" isLeaf="false" text="lwjgl3" />
+              <item name="lwjgl3" type="e9137016:NonAndroidModuleNode" />
+              <presentation>
+                <attributes />
+                <data iconPath="nodes/Module.svg" iconPlugin="com.intellij" isLeaf="false" text="main" />
+                <item name="main" type="e9137016:NonAndroidModuleNode" />
+                <presentation>
+                  <attributes />
+                  <data iconPath="modules/sourceRoot.svg" iconPlugin="com.intellij" isLeaf="false" text="java" />
+                  <item name="java" type="f7eae187:NonAndroidSourceTypeNode" />
+                  <presentation>
+                    <attributes>
+                      <map>
+                        <entry key="filePath" value="$PROJECT_DIR$/lwjgl3/src/main/kotlin/com/tdt4240/group3/lwjgl3" />
+                      </map>
+                    </attributes>
+                    <data iconPath="nodes/package.svg" iconPlugin="com.intellij" isLeaf="false" text="com.tdt4240.group3.lwjgl3" />
+                    <item name="dir{file:///home/tinman/Desktop/Progark/Hexa-battle/lwjgl3/src/main/kotlin/com/tdt4240/group3/lwjgl3}" type="cbb59c9e:AndroidPsiDirectoryNode" />
+                    <presentation>
+                      <attributes>
+                        <map>
+                          <entry key="filePath" value="$PROJECT_DIR$/lwjgl3/src/main/kotlin/com/tdt4240/group3/lwjgl3/Lwjgl3Launcher.kt" />
+                        </map>
+                      </attributes>
+                      <data iconPath="org/jetbrains/kotlin/idea/icons/expui/kotlin.svg" iconPlugin="org.jetbrains.kotlin" isLeaf="true" text="Lwjgl3Launcher.kt" />
+                      <item name="Lwjgl3Launcher.kt" type="24436e51:KtFileTreeNode" />
+                    </presentation>
+                    <presentation>
+                      <attributes>
+                        <map>
+                          <entry key="filePath" value="$PROJECT_DIR$/lwjgl3/src/main/kotlin/com/tdt4240/group3/lwjgl3/StartupHelper.kt" />
+                        </map>
+                      </attributes>
+                      <data iconPath="org/jetbrains/kotlin/idea/icons/expui/kotlin.svg" iconPlugin="org.jetbrains.kotlin" isLeaf="true" text="StartupHelper" />
+                      <item name="StartupHelper" type="2c5a2ef7:KtClassOrObjectTreeNode" />
+                    </presentation>
+                  </presentation>
+                </presentation>
+                <presentation>
+                  <attributes />
+                  <data iconPath="modules/resourcesRoot.svg" iconPlugin="com.intellij" isLeaf="false" text="resources" />
+                  <item name="resources" type="f7eae187:NonAndroidSourceTypeNode" />
+                </presentation>
+              </presentation>
+              <presentation>
+                <attributes />
+                <data iconPath="nodes/Module.svg" iconPlugin="com.intellij" isLeaf="true" text="test" />
+                <item name="test" type="e9137016:NonAndroidModuleNode" />
+              </presentation>
+            </presentation>
+            <presentation>
+              <attributes />
+              <data iconPath="icons/gradle.svg" iconPlugin="com.intellij.gradle" isLeaf="false" text="Gradle Scripts" />
+              <item name="Gradle Scripts" type="ae0cef3a:AndroidBuildScriptsGroupNode" />
+              <presentation>
+                <attributes>
+                  <map>
+                    <entry key="filePath" value="$PROJECT_DIR$/build.gradle" />
+                  </map>
+                </attributes>
+                <data iconPath="icons/groovy/groovy_16x16.svg" iconPlugin="org.intellij.groovy" isLeaf="true" text="build.gradle" />
+                <item name="build.gradle" type="46e09232:AndroidBuildScriptNode" />
+              </presentation>
+              <presentation>
+                <attributes>
+                  <map>
+                    <entry key="filePath" value="$PROJECT_DIR$/android/build.gradle" />
+                  </map>
+                </attributes>
+                <data iconPath="icons/groovy/groovy_16x16.svg" iconPlugin="org.intellij.groovy" isLeaf="true" text="build.gradle" />
+                <item name="build.gradle" type="46e09232:AndroidBuildScriptNode" />
+              </presentation>
+              <presentation>
+                <attributes>
+                  <map>
+                    <entry key="filePath" value="$PROJECT_DIR$/core/build.gradle" />
+                  </map>
+                </attributes>
+                <data iconPath="icons/groovy/groovy_16x16.svg" iconPlugin="org.intellij.groovy" isLeaf="true" text="build.gradle" />
+                <item name="build.gradle" type="46e09232:AndroidBuildScriptNode" />
+              </presentation>
+              <presentation>
+                <attributes>
+                  <map>
+                    <entry key="filePath" value="$PROJECT_DIR$/lwjgl3/build.gradle" />
+                  </map>
+                </attributes>
+                <data iconPath="icons/groovy/groovy_16x16.svg" iconPlugin="org.intellij.groovy" isLeaf="true" text="build.gradle" />
+                <item name="build.gradle" type="46e09232:AndroidBuildScriptNode" />
+              </presentation>
+              <presentation>
+                <attributes>
+                  <map>
+                    <entry key="filePath" value="$PROJECT_DIR$/lwjgl3/nativeimage.gradle" />
+                  </map>
+                </attributes>
+                <data iconPath="icons/groovy/groovy_16x16.svg" iconPlugin="org.intellij.groovy" isLeaf="true" text="nativeimage.gradle" />
+                <item name="nativeimage.gradle" type="46e09232:AndroidBuildScriptNode" />
+              </presentation>
+              <presentation>
+                <attributes>
+                  <map>
+                    <entry key="filePath" value="$PROJECT_DIR$/android/proguard-rules.pro" />
+                  </map>
+                </attributes>
+                <data iconPath="expui/fileTypes/text.svg" iconPlugin="com.intellij" isLeaf="true" text="proguard-rules.pro" />
+                <item name="proguard-rules.pro" type="46e09232:AndroidBuildScriptNode" />
+              </presentation>
+              <presentation>
+                <attributes>
+                  <map>
+                    <entry key="filePath" value="$PROJECT_DIR$/gradle.properties" />
+                  </map>
+                </attributes>
+                <data iconPath="expui/fileTypes/properties.svg" iconPlugin="com.intellij" isLeaf="true" text="gradle.properties" />
+                <item name="gradle.properties" type="46e09232:AndroidBuildScriptNode" />
+              </presentation>
+              <presentation>
+                <attributes>
+                  <map>
+                    <entry key="filePath" value="$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.properties" />
+                  </map>
+                </attributes>
+                <data iconPath="expui/fileTypes/properties.svg" iconPlugin="com.intellij" isLeaf="true" text="gradle-wrapper.properties" />
+                <item name="gradle-wrapper.properties" type="46e09232:AndroidBuildScriptNode" />
+              </presentation>
+              <presentation>
+                <attributes>
+                  <map>
+                    <entry key="filePath" value="$PROJECT_DIR$/local.properties" />
+                  </map>
+                </attributes>
+                <data iconPath="expui/fileTypes/properties.svg" iconPlugin="com.intellij" isLeaf="true" text="local.properties" />
+                <item name="local.properties" type="46e09232:AndroidBuildScriptNode" />
+              </presentation>
+              <presentation>
+                <attributes>
+                  <map>
+                    <entry key="filePath" value="$PROJECT_DIR$/settings.gradle" />
+                  </map>
+                </attributes>
+                <data iconPath="icons/groovy/groovy_16x16.svg" iconPlugin="org.intellij.groovy" isLeaf="true" text="settings.gradle" />
+                <item name="settings.gradle" type="46e09232:AndroidBuildScriptNode" />
+              </presentation>
+            </presentation>
+          </presentation>
+        </subPane>
+      </pane>
+    </panes>
+  </component>
+  <component name="RunConfigurationStartHistory">
+    <history>
+      <element setting="Kotlin.Lwjgl3Launcher" />
+      <element setting="Android App.AndroidLauncher" />
+      <element setting="Gradle.EntityFactoryTest" />
+      <element setting="Android App.AndroidLauncher (1)" />
+    </history>
+  </component>
+  <component name="SplittingTabsState">
+    <tool-windows>
+      <tool-window id="Logcat" selected-tab="0">
+        <tabs>
+          <tab name="Logcat">
+            <content>
+              <panel>{'device':{'emulatorDevice':{'serialNumber':'emulator-5554','isOnline':false,'release':'17','apiLevel':{'majorVersion':37,'minorVersion':0},'featureLevel':37,'avdName':'Medium Phone','avdPath':'/home/tinman/.config/.android/avd/Medium_Phone.avd','type':'HANDHELD'}},'formattingConfig':{'preset':'STANDARD'},'filter':'package:mine ','filterMatchCase':false,'isSoftWrap':false}</panel>
+            </content>
+          </tab>
+        </tabs>
+      </tool-window>
+    </tool-windows>
+  </component>
+  <component name="TerminalTabsStorage">
+    <option name="tabs">
+      <TerminalSessionPersistedTab name="Local" workingDirectory="$PROJECT_DIR$">
+        <option name="shellCommand">
+          <option value="/usr/bin/bash" />
+          <option value="-i" />
+        </option>
+      </TerminalSessionPersistedTab>
+    </option>
+  </component>
+  <component name="TestHistory">
+    <history-entry file="EntityFactoryTest - 2026.04.09 at 15h 02m 38s.xml">
+      <configuration name="EntityFactoryTest" configurationId="GradleRunConfiguration" />
+    </history-entry>
+    <history-entry file="EntityFactoryTest - 2026.04.09 at 15h 03m 05s.xml">
+      <configuration name="EntityFactoryTest" configurationId="GradleRunConfiguration" />
+    </history-entry>
+  </component>
+  <component name="ToolWindowManager">
+    <layoutV2>
+      <window_info id="Bookmarks" show_stripe_button="false" side_tool="true" />
+      <window_info id="Build Variants" show_stripe_button="false" side_tool="true" />
+      <window_info id="Merge Requests" show_stripe_button="false" />
+      <window_info id="Structure" show_stripe_button="false" side_tool="true" />
+      <window_info id="Backup and Sync History" show_stripe_button="false" />
+      <window_info active="true" content_ui="combo" x="6" y="42" width="181" height="520" id="Project" order="0" type="FLOATING" weight="0.19485295" />
+      <window_info id="Commit" order="1" weight="0.23150106" />
+      <window_info id="Resources Explorer" order="2" weight="0.19485295" />
+      <window_info id="Pull Requests" order="3" weight="0.19485295" />
+      <window_info anchor="bottom" id="Android Profiler" show_stripe_button="false" />
+      <window_info anchor="bottom" id="TODO" show_stripe_button="false" />
+      <window_info anchor="bottom" id="Services" show_stripe_button="false" />
+      <window_info anchor="bottom" id="Find" show_stripe_button="false" />
+      <window_info anchor="bottom" id="App Inspection" show_stripe_button="false" />
+      <window_info anchor="bottom" id="Version Control" order="0" />
+      <window_info anchor="bottom" id="Terminal" order="1" weight="0.27312392" />
+      <window_info anchor="bottom" id="Problems" order="2" />
+      <window_info anchor="bottom" id="Problems View" order="3" weight="0.2172775" />
+      <window_info anchor="bottom" id="Logcat" order="4" weight="0.21204188" />
+      <window_info anchor="bottom" id="App Quality Insights" order="5" weight="0.21204188" />
+      <window_info anchor="bottom" id="Build" order="6" weight="0.21204188" />
+      <window_info anchor="bottom" id="Upgrade Assistant" order="7" weight="0.21204188" />
+      <window_info anchor="bottom" id="Run" order="8" show_stripe_button="false" weight="0.27312392" />
+      <window_info anchor="right" id="Trajectory" show_stripe_button="false" />
+      <window_info anchor="right" id="documentation.v2" show_stripe_button="false" side_tool="true" />
+      <window_info anchor="right" id="Coverage" show_stripe_button="false" side_tool="true" />
+      <window_info anchor="right" id="Layout Validation" show_stripe_button="false" />
+      <window_info anchor="right" id="Device Explorer" show_stripe_button="false" side_tool="true" />
+      <window_info anchor="right" id="Desktop Preview" show_stripe_button="false" />
+      <window_info anchor="right" id="App Links Assistant" show_stripe_button="false" />
+      <window_info anchor="right" id="Notifications" order="0" weight="0.32615545" />
+      <window_info anchor="right" id="Gradle" order="1" weight="0.25" />
+      <window_info anchor="right" id="Device Manager" order="2" weight="0.25" />
+      <window_info anchor="right" id="Device Manager 2" order="3" weight="0.32195377" />
+      <window_info anchor="right" x="3" y="23" width="952" height="573" id="Running Devices" order="4" type="WINDOWED" weight="0.32195377" />
+      <window_info anchor="right" id="StudioBot" order="5" weight="0.32195377" />
+      <window_info anchor="right" id="Assistant" order="6" visible="true" weight="0.32615545" />
+      <unified_weights bottom="0.27312392" left="0.23150106" right="0.32195377" />
+    </layoutV2>
+    <recentWindows>
+      <value>Run</value>
+      <value>Terminal</value>
+      <value>Device Manager 2</value>
+      <value>Running Devices</value>
+      <value>StudioBot</value>
+      <value>Commit</value>
+      <value>Project</value>
+      <value>Pull Requests</value>
+      <value>Resources Explorer</value>
+      <value>Notifications</value>
+      <value>Upgrade Assistant</value>
+      <value>Build</value>
+      <value>Assistant</value>
+      <value>Problems View</value>
+      <value>App Quality Insights</value>
+      <value>Logcat</value>
+    </recentWindows>
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="278" y="195" key="#Updates.ideScale=60" timestamp="1776279183788">
+      <screen x="0" y="0" width="960" height="600" />
+    </state>
+    <state x="278" y="195" key="#Updates.ideScale=60/0.0.960.600/1920.0.960.540@0.0.960.600" timestamp="1776279183788" />
+    <state x="79" y="19" key="#com.intellij.execution.impl.EditConfigurationsDialog.ideScale=60" timestamp="1776762726924">
+      <screen x="0" y="19" width="960" height="580" />
+    </state>
+    <state x="79" y="19" key="#com.intellij.execution.impl.EditConfigurationsDialog.ideScale=60/0.19.960.580@0.19.960.580" timestamp="1776762726924" />
+    <state x="292" y="179" width="375" height="263" key="#com.intellij.refactoring.rename.AutomaticRenamingDialog.ideScale=60" timestamp="1775738661380">
+      <screen x="0" y="19" width="960" height="580" />
+    </state>
+    <state x="292" y="179" width="375" height="263" key="#com.intellij.refactoring.rename.AutomaticRenamingDialog.ideScale=60/0.19.960.580@0.19.960.580" timestamp="1775738661380" />
+    <state x="369" y="194" key="FileChooserDialogImpl.ideScale=60" timestamp="1776777252109">
+      <screen x="0" y="19" width="960" height="580" />
+    </state>
+    <state x="369" y="194" key="FileChooserDialogImpl.ideScale=60/0.19.960.580@0.19.960.580" timestamp="1776777252109" />
+    <state width="908" height="131" key="GridCell.Tab.0.bottom.ideScale=60" timestamp="1776853586495">
+      <screen x="0" y="0" width="960" height="600" />
+    </state>
+    <state width="908" height="203" key="GridCell.Tab.0.bottom.ideScale=60/0.0.960.600/1920.0.960.540@0.0.960.600" timestamp="1776355662052" />
+    <state width="908" height="131" key="GridCell.Tab.0.bottom.ideScale=60/0.0.960.600@0.0.960.600" timestamp="1776853586495" />
+    <state width="908" height="112" key="GridCell.Tab.0.bottom.ideScale=60/0.19.960.580@0.19.960.580" timestamp="1776781248351" />
+    <state width="908" height="131" key="GridCell.Tab.0.center.ideScale=60" timestamp="1776853586495">
+      <screen x="0" y="0" width="960" height="600" />
+    </state>
+    <state width="908" height="203" key="GridCell.Tab.0.center.ideScale=60/0.0.960.600/1920.0.960.540@0.0.960.600" timestamp="1776355662052" />
+    <state width="908" height="131" key="GridCell.Tab.0.center.ideScale=60/0.0.960.600@0.0.960.600" timestamp="1776853586495" />
+    <state width="908" height="112" key="GridCell.Tab.0.center.ideScale=60/0.19.960.580@0.19.960.580" timestamp="1776781248351" />
+    <state width="908" height="131" key="GridCell.Tab.0.left.ideScale=60" timestamp="1776853586494">
+      <screen x="0" y="0" width="960" height="600" />
+    </state>
+    <state width="908" height="203" key="GridCell.Tab.0.left.ideScale=60/0.0.960.600/1920.0.960.540@0.0.960.600" timestamp="1776355662052" />
+    <state width="908" height="131" key="GridCell.Tab.0.left.ideScale=60/0.0.960.600@0.0.960.600" timestamp="1776853586494" />
+    <state width="908" height="112" key="GridCell.Tab.0.left.ideScale=60/0.19.960.580@0.19.960.580" timestamp="1776781248351" />
+    <state width="908" height="131" key="GridCell.Tab.0.right.ideScale=60" timestamp="1776853586495">
+      <screen x="0" y="0" width="960" height="600" />
+    </state>
+    <state width="908" height="203" key="GridCell.Tab.0.right.ideScale=60/0.0.960.600/1920.0.960.540@0.0.960.600" timestamp="1776355662052" />
+    <state width="908" height="131" key="GridCell.Tab.0.right.ideScale=60/0.0.960.600@0.0.960.600" timestamp="1776853586495" />
+    <state width="908" height="112" key="GridCell.Tab.0.right.ideScale=60/0.19.960.580@0.19.960.580" timestamp="1776781248351" />
+    <state x="3" y="23" width="952" height="573" key="MergeDialog.ideScale=60" timestamp="1776349934472">
+      <screen x="0" y="0" width="960" height="600" />
+    </state>
+    <state x="3" y="23" width="952" height="573" key="MergeDialog.ideScale=60/0.0.960.600/1920.0.960.540@0.0.960.600" timestamp="1775991601247" />
+    <state x="3" y="23" width="952" height="573" key="MergeDialog.ideScale=60/0.0.960.600@0.0.960.600" timestamp="1776349934472" />
+    <state x="283" y="193" key="MultipleFileMergeDialog.ideScale=60" timestamp="1776349937104">
+      <screen x="0" y="0" width="960" height="600" />
+    </state>
+    <state x="283" y="193" key="MultipleFileMergeDialog.ideScale=60/0.0.960.600/1920.0.960.540@0.0.960.600" timestamp="1776280308888" />
+    <state x="283" y="193" key="MultipleFileMergeDialog.ideScale=60/0.0.960.600@0.0.960.600" timestamp="1776349937104" />
+    <state x="794" y="501" width="149" height="71" key="ProcessPopupWindow.ideScale=60" timestamp="1776279333919">
+      <screen x="0" y="0" width="960" height="600" />
+    </state>
+    <state x="794" y="501" width="149" height="71" key="ProcessPopupWindow.ideScale=60/0.0.960.600/1920.0.960.540@0.0.960.600" timestamp="1776279333919" />
+    <state x="383" y="176" width="191" height="267" key="RollbackChangesDialog.ideScale=60" timestamp="1776718572350">
+      <screen x="0" y="19" width="960" height="580" />
+    </state>
+    <state x="383" y="162" width="191" height="267" key="RollbackChangesDialog.ideScale=60/0.0.960.600/1920.0.960.540@0.0.960.600" timestamp="1776279876669" />
+    <state x="383" y="162" key="RollbackChangesDialog.ideScale=60/0.0.960.600@0.0.960.600" timestamp="1776342332451" />
+    <state x="383" y="176" key="RollbackChangesDialog.ideScale=60/0.19.960.580@0.19.960.580" timestamp="1776718572350" />
+    <state x="0" y="0" key="SettingsEditor" timestamp="1775681261742">
+      <screen x="0" y="0" width="960" height="600" />
+    </state>
+    <state x="132" y="96" width="516" height="350" key="SettingsEditor.ideScale=60" timestamp="1776281506249">
+      <screen x="0" y="0" width="960" height="600" />
+    </state>
+    <state x="132" y="96" width="516" height="350" key="SettingsEditor.ideScale=60/0.0.960.600/1920.0.960.540@0.0.960.600" timestamp="1776281506249" />
+    <state x="86" y="75" key="SettingsEditor.ideScale=70" timestamp="1775681524280">
+      <screen x="0" y="0" width="960" height="600" />
+    </state>
+    <state x="86" y="75" key="SettingsEditor.ideScale=70/0.0.960.600/1920.0.960.540@0.0.960.600" timestamp="1775681524280" />
+    <state x="0" y="0" key="SettingsEditor/0.0.960.600/1920.0.960.540@0.0.960.600" timestamp="1775681261742" />
+    <state x="348" y="169" key="com.intellij.openapi.editor.actions.MultiplePasteAction$ClipboardContentChooser.ideScale=60" timestamp="1775767327262">
+      <screen x="0" y="0" width="960" height="600" />
+    </state>
+    <state x="348" y="169" key="com.intellij.openapi.editor.actions.MultiplePasteAction$ClipboardContentChooser.ideScale=60/0.0.960.600/1920.0.960.540@0.0.960.600" timestamp="1775767327262" />
+    <state x="79" y="19" width="800" height="580" key="conflicts.dialog.ideScale=60" timestamp="1775739542969">
+      <screen x="0" y="19" width="960" height="580" />
+    </state>
+    <state x="79" y="19" width="800" height="580" key="conflicts.dialog.ideScale=60/0.19.960.580@0.19.960.580" timestamp="1775739542969" />
+    <state x="4" y="0" key="git4idea.rebase.GitUnstructuredEditor.ideScale=60" timestamp="1776349724286">
+      <screen x="0" y="0" width="960" height="600" />
+    </state>
+    <state x="4" y="0" key="git4idea.rebase.GitUnstructuredEditor.ideScale=60/0.0.960.600@0.0.960.600" timestamp="1776349724286" />
+    <state x="309" y="143" width="466" height="211" key="search.everywhere.popup.ideScale=60" timestamp="1776799412327">
+      <screen x="0" y="19" width="960" height="580" />
+    </state>
+    <state x="309" y="128" width="466" height="219" key="search.everywhere.popup.ideScale=60/0.0.960.600@0.0.960.600" timestamp="1776346563513" />
+    <state x="309" y="143" width="466" height="211" key="search.everywhere.popup.ideScale=60/0.19.960.580@0.19.960.580" timestamp="1776799412327" />
+  </component>
+  <component name="editorHistoryManager">
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/view/.gitkeep" />
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/model/components/HexComponent.kt" />
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/view/View.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="2272">
+            <caret line="149" selection-start-line="149" selection-end-line="149" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/states/playstate/PlayerTurnState.kt" />
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/states/playstate/PlaySubState.kt" />
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/states/playstate/PauseState.kt" />
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/screens/MenuScreen.kt" />
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/screens/PlayScreen.kt" />
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/states/playstate/EnemyTurnState.kt" />
+    <entry file="ghpr://{&quot;sessionId&quot;:&quot;1776279270233&quot;,&quot;projectHash&quot;:&quot;ed409350&quot;,&quot;repository&quot;:{&quot;serverPath&quot;:{&quot;myHost&quot;:&quot;github.com&quot;},&quot;repositoryPath&quot;:{&quot;owner&quot;:&quot;armanilknem&quot;,&quot;repository&quot;:&quot;Hexa-battle&quot;}},&quot;prId&quot;:{&quot;id&quot;:&quot;PR_kwDORccdiM7R9pwY&quot;,&quot;number&quot;:34},&quot;isDiff&quot;:false}">
+      <provider selected="true" editor-type-id="GHPR" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/android/AndroidManifest.xml">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="316">
+          <caret line="26" column="11" selection-start-line="26" selection-start-column="11" selection-end-line="26" selection-end-column="11" />
+        </state>
+      </provider>
+      <provider editor-type-id="android-manifest" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/model/FlowExplained" />
+    <entry file="file://$PROJECT_DIR$/gradle.properties">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="416">
+          <caret line="26" column="17" selection-start-line="26" selection-start-column="17" selection-end-line="26" selection-end-column="17" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/model/components/marker/MoveIntentComponent.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="96">
+            <caret line="8" column="6" selection-start-line="8" selection-start-column="6" selection-end-line="8" selection-end-column="6" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/model/systems/MovementSystem.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="144">
+            <caret line="17" column="17" selection-start-line="17" selection-start-column="17" selection-end-line="17" selection-end-column="17" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/model/systems/CollisionSystem.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="80">
+            <caret line="12" column="6" selection-start-line="12" selection-start-column="6" selection-end-line="12" selection-end-column="6" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/controller/MovementController.kt" />
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/controller/CollisionController.kt" />
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/controller/PlayController.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="-918">
+            <caret line="15" column="6" selection-start-line="15" selection-start-column="6" selection-end-line="15" selection-end-column="6" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/controller/SelectionController.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="80">
+            <caret line="4" column="6" selection-start-line="4" selection-start-column="6" selection-end-line="4" selection-end-column="6" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/controller/TroopCreationController.kt" />
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/view/screens/OptionsScreen.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="80">
+            <caret line="9" column="6" selection-start-line="9" selection-start-column="6" selection-end-line="9" selection-end-column="6" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/view/screens/MenuScreen.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="96">
+            <caret line="36" column="54" selection-start-line="36" selection-start-column="54" selection-end-line="36" selection-end-column="54" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/model/components/TeamComponent.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="208">
+            <caret line="10" column="12" selection-start-line="10" selection-start-column="12" selection-end-line="10" selection-end-column="12" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/model/systems/PlayerSystem.kt" />
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/model/components/PositionComponent.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="128">
+            <caret line="9" column="17" selection-start-line="9" selection-start-column="17" selection-end-line="9" selection-end-column="17" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/model/components/GameStateComponent.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="256">
+            <caret line="14" column="5" selection-start-line="14" selection-start-column="5" selection-end-line="14" selection-end-column="5" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/model/systems/TroopCreationSystem.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="1264">
+            <caret line="71" column="26" selection-start-line="71" selection-start-column="8" selection-end-line="71" selection-end-column="26" />
+            <folding>
+              <element signature="e#42#821#0" expanded="true" />
+            </folding>
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/model/entities/EntityFactory.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="592">
+            <caret line="46" column="17" selection-start-line="46" selection-start-column="17" selection-end-line="46" selection-end-column="17" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/model/components/TroopComponent.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="96">
+            <caret line="7" column="6" selection-start-line="7" selection-start-column="6" selection-end-line="7" selection-end-column="6" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/model/systems/SelectionSystem.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="976">
+            <caret line="71" selection-start-line="71" selection-end-line="71" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/model/systems/TurnSystem.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="108">
+            <caret line="36" column="9" selection-start-line="36" selection-start-column="9" selection-end-line="36" selection-end-column="9" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/model/components/TileComponent.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="80">
+            <caret line="6" column="6" selection-start-line="6" selection-start-column="6" selection-end-line="6" selection-end-column="6" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/controller/PauseController.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="80">
+            <caret line="5" column="6" selection-start-line="5" selection-start-column="6" selection-end-line="5" selection-end-column="6" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/core/src/test/kotlin/com/tdt4240/group3/model/entities/EntityFactoryTest.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="1008">
+            <caret line="55" column="23" selection-start-line="55" selection-start-column="23" selection-end-line="55" selection-end-column="23" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/controller/TurnController.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="128">
+            <caret line="6" column="1" selection-start-line="6" selection-start-column="1" selection-end-line="6" selection-end-column="1" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/view/screens/PlayScreen.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="2416">
+            <caret line="170" column="63" selection-start-line="170" selection-start-column="63" selection-end-line="170" selection-end-column="63" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/local.properties">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="32">
+          <caret line="2" selection-start-line="2" selection-end-line="2" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.properties">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="32">
+          <caret line="2" column="71" selection-start-line="2" selection-start-column="71" selection-end-line="2" selection-end-column="71" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/build.gradle">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="144">
+          <caret line="9" column="51" selection-start-line="9" selection-start-column="51" selection-end-line="9" selection-end-column="51" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/android/build.gradle">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="560">
+          <caret line="35" column="20" selection-start-line="35" selection-start-column="20" selection-end-line="35" selection-end-column="20" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/android/src/main/kotlin/com/tdt4240/group3/android/AndroidLauncher.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state>
+            <caret column="34" selection-start-column="34" selection-end-column="34" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/lwjgl3/src/main/kotlin/com/tdt4240/group3/lwjgl3/Lwjgl3Launcher.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state>
+            <caret column="31" selection-start-column="31" selection-end-column="31" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/core/src/main/kotlin/com/tdt4240/group3/Hexa_Battle.kt">
+      <provider selected="true" editor-type-id="android-source-code">
+        <state>
+          <editor-state relative-caret-position="80">
+            <caret line="26" column="42" selection-start-line="26" selection-start-column="42" selection-end-line="26" selection-end-column="42" />
+          </editor-state>
+        </state>
+      </provider>
+    </entry>
+  </component>
+</project>
