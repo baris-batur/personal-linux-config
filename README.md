@@ -94,8 +94,3 @@ git push
 ```
 
 Periodically refresh `native-pkgs.txt` / `aur-pkgs.txt` so newly installed apps aren't lost on the next migration.
-
-## Gotchas
-
-- Never `git clone` something directly into `wallpapers/` (or any tracked folder) — a nested `.git` directory gets picked up as thousands of loose files on the next `git add` and can blow past GitHub's pack size limit.
-- Keep cache/profile-heavy app folders (browsers, IDEs, emulators) out of git entirely — sync those separately if needed, they don't belong in a config repo.
